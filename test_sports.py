@@ -235,6 +235,33 @@ class Tv(unittest.TestCase):
             self.assertIn(key, g)
         self.assertEqual("2026-11-28T13:00:00Z", g["start"])
 
+    def test_a_dead_service_is_given_up_quickly(self):
+        """Three failures in a row and no more requests: the file itself must still be published in time."""
+        games = [{"id": i, "state": "pre", "start": "2026-11-29T12:00:00Z"} for i in range(50)]
+
+        def down(path):
+            raise OSError("timed out")
+
+        self.assertEqual(sports.TV_FAILS_IN_A_ROW, sports.add_tv(games, down, self.NOW))
+        self.assertFalse(any("tv" in g for g in games))
+
+    def test_one_failure_among_answers_does_not_stop_it(self):
+        games = [{"id": i, "state": "pre", "start": "2026-11-29T12:00:00Z"} for i in range(6)]
+
+        def flaky(path):
+            if path.endswith("=1") or path.endswith("=3"):
+                raise OSError("timed out")
+            return {"game": {"tvNetworks": [{"name": "ספורט 1"}]}}
+
+        self.assertEqual(6, sports.add_tv(games, flaky, self.NOW))
+        self.assertEqual([0, 2, 4, 5], [g["id"] for g in games if "tv" in g])
+
+    def test_the_time_budget_stops_it(self):
+        games = [{"id": i, "state": "pre", "start": "2026-11-29T12:00:00Z"} for i in range(10)]
+        ticks = iter([0, 0, 100, 200, 300, 400, 500])
+        asked = sports.add_tv(games, lambda p: {"game": {"tvNetworks": [{"name": "ספורט 1"}]}}, self.NOW, clock=lambda: next(ticks))
+        self.assertEqual(3, asked)
+
     def test_requests_are_capped(self):
         games = [{"id": i, "state": "pre", "start": "2026-11-29T12:00:00Z"} for i in range(200)]
         asked = sports.add_tv(games, lambda p: {"game": {"tvNetworks": [{"name": "ספורט 1"}]}}, self.NOW)

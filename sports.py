@@ -53,16 +53,17 @@ COMPETITIONS = [
 ]
 
 
-def fetch(path, tries=3):
+def fetch(path, tries=3, timeout=TIMEOUT):
     last = None
     for i in range(tries):
         try:
             req = urllib.request.Request(BASE + path, headers={"User-Agent": UA, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.loads(r.read().decode("utf-8"))
         except Exception as e:
             last = e
-            time.sleep(1.5 * (i + 1))
+            if i + 1 < tries:
+                time.sleep(1.5 * (i + 1))
     raise last
 
 
@@ -180,6 +181,11 @@ TV_BACK = dt.timedelta(hours=4)
 TV_AHEAD = dt.timedelta(days=8)
 # תקרה לבקשות בריצה אחת (בערך 40 בשבוע רגיל), כדי שתקלה לא תהפוך למאות בקשות.
 TV_MAX = 80
+# הערוצים הם תוספת: הם לא יכולים לעכב את הקובץ כולו (לעבודה יש 15 דקות). שלוש בקשות שנכשלו ברצף, או ארבע דקות
+# בסך הכול, ושאר המשחקים נשארים בלי "tv" בריצה הזאת. בקשה אחת מחכה לכל היותר 10 שניות.
+TV_FAILS_IN_A_ROW = 3
+TV_BUDGET_S = 240
+TV_TIMEOUT = 10
 
 
 def tv_path(game_id):
@@ -212,12 +218,13 @@ def wants_tv(g, now):
     return s is not None and now - TV_BACK <= s <= now + TV_AHEAD
 
 
-def add_tv(games, get, now):
-    """מוסיף "tv" (רשימת שמות) לכל משחק בחלון שיש לו ערוץ. משחק שהבקשה שלו נכשלה נשאר בלי המפתח, והשאר ממשיכים.
-    מחזיר כמה בקשות נשלחו."""
-    asked = 0
+def add_tv(games, get, now, clock=time.monotonic):
+    """מוסיף "tv" (רשימת שמות) לכל משחק בחלון שיש לו ערוץ. משחק שהבקשה שלו נכשלה נשאר בלי המפתח, והשאר ממשיכים;
+    אחרי [TV_FAILS_IN_A_ROW] כשלים ברצף, או כשעברו [TV_BUDGET_S] שניות, מפסיקים לשאול. מחזיר כמה בקשות נשלחו."""
+    asked = fails = 0
+    start = clock()
     for g in games:
-        if asked >= TV_MAX:
+        if asked >= TV_MAX or fails >= TV_FAILS_IN_A_ROW or clock() - start > TV_BUDGET_S:
             break
         if not wants_tv(g, now):
             continue
@@ -225,8 +232,10 @@ def add_tv(games, get, now):
         try:
             names = parse_tv(get(tv_path(g["id"])))
         except Exception as e:
+            fails += 1
             print("ערוץ למשחק %s: %s" % (g.get("id"), e), file=sys.stderr)
             continue
+        fails = 0
         if names:
             g["tv"] = names
     return asked
@@ -269,7 +278,7 @@ def main():
     out_dir = sys.argv[1] if len(sys.argv) > 1 else "dist"
     os.makedirs(out_dir, exist_ok=True)
     # ערוץ של משחק בודד: ניסיון אחד, כדי שתקלה לא תעכב את הריצה (המשחק פשוט נשאר בלי "tv").
-    doc = build(fetch, get_one=lambda path: fetch(path, tries=1))
+    doc = build(fetch, get_one=lambda path: fetch(path, tries=1, timeout=TV_TIMEOUT))
     print("%d משחקים, %d טבלאות, %d נפלו, %d עם ערוץ שידור" % (len(doc["games"]), len(doc["tables"]), len(doc["failed"]),
                                                             sum(1 for g in doc["games"] if g.get("tv"))))
     if too_little(doc):
