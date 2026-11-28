@@ -1,13 +1,13 @@
 # לוח שידורים ישראלי — דוח ריצה
 
-נבנה: 2026-11-28T09:14:08+00:00
+נבנה: 2026-11-28T21:12:40+00:00
 
 | מקור | ערוצים | תוכניות | עד |
 |---|---|---|---|
 | freetv | 0 | 0 | - |
-| cellcom | 143 | 33516 | 2026-12-14 21:59 |
+| cellcom | 143 | 31578 | 2026-12-14 23:00 |
 | yes | 133 | 30784 | 2026-12-05 01:50 |
-| epgshare | 107 | 10401 | 2026-11-30 06:15 |
+| epgshare | 107 | 9941 | 2026-12-02 01:00 |
 | openepg | 38 | 1992 | 2026-11-30 03:00 |
 
 | מפתח | שמות תצוגה | מקור | עד | ימים קדימה |
@@ -20,23 +20,23 @@
 | discovery | דיסקברי · Discovery Channel · Discovery · yes 42 | cellcom | 2026-12-04 21:59 | 6 |
 | disney | דיסני · Disney Channel · Disney · yes 89 | cellcom | 2026-12-04 21:59 | 6 |
 | disneyjunior | דיסני ג'וניור · Disney Junior · yes 84 | cellcom | 2026-12-08 22:10 | 10 |
-| echannel | ערוץ הבידור E · E! Entertainment | epgshare | 2026-11-30 00:24 | 1 |
+| echannel | ערוץ הבידור E · E! Entertainment | epgshare | 2026-12-01 00:24 | 2 |
 | ego | אגו · EGO · yes 117 | yes | 2026-12-04 22:20 | 6 |
 | eurosport1 | יורוספורט 1 · Eurosport 1 Israel · Eurosport 1 · yes 61 | cellcom | 2026-12-04 22:30 | 6 |
 | eurosport2 | יורוספורט 2 · Eurosport 2 Israel · Eurosport 2 · yes 62 | cellcom | 2026-12-04 21:59 | 6 |
 | foodchannel | ערוץ האוכל · Food Channel · yes 73 | yes | 2026-12-04 22:30 | 6 |
 | foody | FOODY · yes 212 | cellcom | 2026-12-04 22:03 | 6 |
-| ftv | ערוץ האופנה FTV · Fashion TV · ערוץ האופנה FTV שידור חי | epgshare | 2026-11-30 06:15 | 1 |
+| ftv | ערוץ האופנה FTV · Fashion TV · ערוץ האופנה FTV שידור חי | epgshare | 2026-12-01 06:15 | 2 |
 | history | היסטוריה · History Channel · History · History SD · yes 44 · yes 45 | yes | 2026-12-04 04:00 | 5 |
 | hop | הופ · HOP · yes 82 | yes | 2026-12-05 00:35 | 6 |
 | hopchildhood | הופ ילדות · HOP Childhood · HOP! Childhood · yes 83 | yes | 2026-12-04 22:00 | 6 |
 | hotcinema1 | הוט סינמה 1 · HOT Cinema 1 · הוט סינמה 1.il | openepg | 2026-11-30 01:13 | 1 |
 | hotcinema2 | הוט סינמה 2 · HOT Cinema 2 · הוט סינמה 2.il | openepg | 2026-11-30 01:06 | 1 |
 | hotcinema3 | הוט סינמה 3 · HOT Cinema 3 · הוט סינמה 3.il | openepg | 2026-11-30 01:16 | 1 |
-| hotisraeli | הוט בידור ישראלי · HOT Israeli Entertainment | epgshare | 2026-11-30 00:02 | 1 |
+| hotisraeli | הוט בידור ישראלי · HOT Israeli Entertainment | epgshare | 2026-12-01 00:02 | 2 |
 | i24ar | i24NEWS Arabic · i24 Arabic · yes 119 | yes | 2026-12-04 23:00 | 6 |
 | i24en | i24NEWS English · i24 English · yes 118 | cellcom | 2026-12-09 22:00 | 11 |
-| i24fr | i24NEWS French · i24 French | cellcom | 2026-12-14 10:00 | 16 |
+| i24fr | i24NEWS French · i24 French | cellcom | 2026-12-14 21:30 | 16 |
 | i24he | i24 עברית · i24NEWS Hebrew · i24NEWS · עברית i24 · yes 15 | cellcom | 2026-12-06 21:59 | 8 |
 | junior | ג'וניור · Junior · yes 93 | cellcom | 2026-12-06 22:18 | 8 |
 | kan11 | כאן 11 · Kan 11 · ערוץ 11 · yes 11 · yes 311 · yes 511 | cellcom | 2026-12-11 21:59 | 13 |
@@ -71,18 +71,18 @@
 | sport6 | ספורט 6 · Sport 6 Israel · yes 64 | cellcom | 2026-12-02 21:59 | 4 |
 | teennick | טין ניק · TeenNick · yes 94 | yes | 2026-12-04 22:20 | 6 |
 | travel | ערוץ הטיולים · Travel Channel · yes 72 | yes | 2026-12-04 22:15 | 6 |
-| viva | ערוץ ויוה · Viva · ערוץ ויוה שידור חי | epgshare | 2026-11-30 00:25 | 1 |
-| vivapremium | ויוה פרימיום · Viva Premium | epgshare | 2026-11-30 05:32 | 1 |
-| x. | Поехали! | cellcom | 2026-12-14 09:30 | 16 |
-| x.+סלקוםactionmovies | +סלקום ACTION MOVIES | cellcom | 2026-12-03 13:32 | 5 |
-| x.+סלקוםcomedymovies | +סלקום COMEDY MOVIES | cellcom | 2026-12-03 13:12 | 5 |
-| x.+סלקוםdramamovies | +סלקום DRAMA MOVIES | cellcom | 2026-12-03 12:37 | 5 |
-| x.+סלקוםfamilymovies | +סלקום FAMILY MOVIES | cellcom | 2026-12-03 14:21 | 5 |
+| viva | ערוץ ויוה · Viva · ערוץ ויוה שידור חי | epgshare | 2026-12-01 00:25 | 2 |
+| vivapremium | ויוה פרימיום · Viva Premium | epgshare | 2026-12-01 05:45 | 2 |
+| x. | Поехали! | cellcom | 2026-12-14 21:30 | 16 |
+| x.+סלקוםactionmovies | +סלקום ACTION MOVIES | cellcom | 2026-12-03 13:32 | 4 |
+| x.+סלקוםcomedymovies | +סלקום COMEDY MOVIES | cellcom | 2026-12-03 13:12 | 4 |
+| x.+סלקוםdramamovies | +סלקום DRAMA MOVIES | cellcom | 2026-12-03 12:37 | 4 |
+| x.+סלקוםfamilymovies | +סלקום FAMILY MOVIES | cellcom | 2026-12-03 14:21 | 4 |
 | x.1+1 | 1+1 · yes 196 | cellcom | 2026-12-07 21:59 | 9 |
 | x.102תלאביב | 102 תל-אביב | cellcom | 2026-12-06 22:00 | 8 |
 | x.24 | Россия 24 | cellcom | 2026-12-03 22:00 | 5 |
 | x.8tv | 8TV | cellcom | 2026-12-03 22:50 | 5 |
-| x.animalplanet | animal planet · yes 47 | cellcom | 2026-12-14 21:59 | 16 |
+| x.animalplanet | animal planet · yes 47 | cellcom | 2026-12-14 22:00 | 16 |
 | x.arte | ARTE · yes 133 | yes | 2026-12-04 23:25 | 6 |
 | x.beautyz | Beautyz · yes 76 | yes | 2026-12-04 22:27 | 6 |
 | x.bloomberg | Bloomberg · yes 106 | yes | 2026-12-04 05:00 | 5 |
@@ -116,7 +116,7 @@
 | x.france24fr | France 24 fr · yes 107 | yes | 2026-12-04 04:00 | 5 |
 | x.france3 | FRANCE3 · yes 131 | yes | 2026-12-04 23:35 | 6 |
 | x.friday | !FRIDAY | cellcom | 2026-12-03 23:40 | 5 |
-| x.gbnews | GBNews | cellcom | 2026-12-14 09:30 | 16 |
+| x.gbnews | GBNews | cellcom | 2026-12-14 23:00 | 16 |
 | x.goodlife+ | GOOD LIFE+ | cellcom | 2026-12-06 21:59 | 8 |
 | x.greekmusic | Greek music (MAD World) · yes 210 | yes | 2026-12-04 05:00 | 5 |
 | x.halatv | HALA TV (Ben) · yes 141 | yes | 2026-12-04 22:00 | 6 |
@@ -170,7 +170,7 @@
 | x.rtl | RTL · yes 120 | yes | 2026-12-04 22:05 | 6 |
 | x.rtm | RTM · yes 147 | yes | 2026-12-04 22:00 | 6 |
 | x.rtr | РТР-Планета - RTR · yes 182 | cellcom | 2026-12-07 21:59 | 9 |
-| x.rtvi | RTVi | cellcom | 2026-12-14 10:00 | 16 |
+| x.rtvi | RTVi | cellcom | 2026-12-14 21:50 | 16 |
 | x.sat1 | SAT 1 · yes 122 | yes | 2026-12-04 22:00 | 6 |
 | x.shansontv | SHANSON.TV · yes 198 | cellcom | 2026-12-08 21:59 | 10 |
 | x.skynews | Sky News · yes 103 | yes | 2026-12-04 22:00 | 6 |
@@ -225,20 +225,20 @@
 | x.כאןתרבות | כאן תרבות | cellcom | 2026-12-06 22:00 | 8 |
 | x.כחוליוון | כחול יוון | cellcom | 2026-11-29 22:00 | 1 |
 | x.לוגי | לוגי | cellcom | 2026-12-06 21:59 | 8 |
-| x.מוזיקהil | מוזיקה il | cellcom | 2026-12-14 09:30 | 16 |
-| x.סלקום+דוקו | סלקום+ דוקו | cellcom | 2026-12-04 15:41 | 6 |
-| x.סלקום+סדרות | סלקום+ סדרות | cellcom | 2026-12-04 13:13 | 6 |
-| x.סלקום+קידס | סלקום+ קידס | cellcom | 2026-12-03 12:33 | 5 |
-| x.סלקוםactionmovies | סלקום ACTION MOVIES | cellcom | 2026-12-03 13:32 | 5 |
-| x.סלקוםcomedymovies | סלקום COMEDY MOVIES | cellcom | 2026-12-03 13:12 | 5 |
-| x.סלקוםdramamovies | סלקום DRAMA MOVIES | cellcom | 2026-12-03 12:37 | 5 |
-| x.סלקוםfamilymovies | סלקום FAMILY MOVIES | cellcom | 2026-12-03 14:21 | 5 |
-| x.סלקוםדוקו | סלקום דוקו | cellcom | 2026-12-04 15:41 | 6 |
-| x.סלקוםסדרות | סלקום סדרות | cellcom | 2026-12-04 13:13 | 6 |
-| x.סלקוםקידס | סלקום קידס | cellcom | 2026-12-03 12:33 | 5 |
+| x.מוזיקהil | מוזיקה il | cellcom | 2026-12-14 22:30 | 16 |
+| x.סלקום+דוקו | סלקום+ דוקו | cellcom | 2026-12-04 15:41 | 5 |
+| x.סלקום+סדרות | סלקום+ סדרות | cellcom | 2026-12-04 13:13 | 5 |
+| x.סלקום+קידס | סלקום+ קידס | cellcom | 2026-12-03 12:33 | 4 |
+| x.סלקוםactionmovies | סלקום ACTION MOVIES | cellcom | 2026-12-03 13:32 | 4 |
+| x.סלקוםcomedymovies | סלקום COMEDY MOVIES | cellcom | 2026-12-03 13:12 | 4 |
+| x.סלקוםdramamovies | סלקום DRAMA MOVIES | cellcom | 2026-12-03 12:37 | 4 |
+| x.סלקוםfamilymovies | סלקום FAMILY MOVIES | cellcom | 2026-12-03 14:21 | 4 |
+| x.סלקוםדוקו | סלקום דוקו | cellcom | 2026-12-04 15:41 | 5 |
+| x.סלקוםסדרות | סלקום סדרות | cellcom | 2026-12-04 13:13 | 5 |
+| x.סלקוםקידס | סלקום קידס | cellcom | 2026-12-03 12:33 | 4 |
 | x.עושיםחדשות16 | עושים חדשות 16 | cellcom | 2026-12-04 23:00 | 6 |
-| x.ערוץ3 | ערוץ 3 שידור חי | epgshare | 2026-11-30 00:17 | 1 |
-| x.ערוץ8 | ערוץ 8 שידור חי | epgshare | 2026-11-30 00:35 | 1 |
+| x.ערוץ3 | ערוץ 3 שידור חי | epgshare | 2026-12-01 00:17 | 2 |
+| x.ערוץ8 | ערוץ 8 שידור חי | epgshare | 2026-12-01 00:35 | 2 |
 | x.ערוץדוקופשע | ערוץ דוקו פשע | cellcom | 2026-12-06 21:59 | 8 |
 | x.ערוץהאהבה | ערוץ האהבה | cellcom | 2026-12-06 21:59 | 8 |
 | x.ערוץהאקשןהעולמי1 | ערוץ האקשן העולמי 1 | cellcom | 2026-12-06 21:59 | 8 |
