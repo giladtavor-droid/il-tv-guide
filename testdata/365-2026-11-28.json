@@ -1,0 +1,597 @@
+{
+ "_about": "365Scores, read 2026-11-28 ~14:45 Israel time: Ligat Ha'Al's games list (competitions=42, trimmed to the fields sports.py reads, times in UTC as the pipeline's own request gets them) and four games' own answers (userCountryId=6), trimmed to tvNetworks.",
+ "games": {
+  "games": [
+   {
+    "id": 4739285,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-11-28T13:00:00+00:00",
+    "statusGroup": 3,
+    "statusText": "מח' שניה",
+    "gameTime": 82.0,
+    "roundNum": 11,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 561,
+     "name": "בני סכנין",
+     "symbolicName": "BNS",
+     "score": 1.0,
+     "color": "#B90101"
+    },
+    "awayCompetitor": {
+     "id": 562,
+     "name": "מכבי חיפה",
+     "symbolicName": "MHA",
+     "score": 0.0,
+     "color": "#009900"
+    }
+   },
+   {
+    "id": 4739282,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-11-28T15:30:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 11,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 574,
+     "name": "הפועל רמת גן",
+     "symbolicName": "HRG",
+     "score": -1.0,
+     "color": "#FF0000"
+    },
+    "awayCompetitor": {
+     "id": 563,
+     "name": "עירוני קרית שמונה",
+     "symbolicName": "IKS",
+     "score": -1.0,
+     "color": "#1A4CA1"
+    }
+   },
+   {
+    "id": 4739283,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-11-28T16:00:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 11,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 575,
+     "name": "הפועל חיפה",
+     "symbolicName": "HHA",
+     "score": -1.0,
+     "color": "#DD0301"
+    },
+    "awayCompetitor": {
+     "id": 606,
+     "name": "עירוני טבריה",
+     "symbolicName": "ITB",
+     "score": -1.0,
+     "color": "#c7d0d8"
+    }
+   },
+   {
+    "id": 4739281,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-11-28T17:00:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 11,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 566,
+     "name": "מכבי תל אביב",
+     "symbolicName": "MTA",
+     "score": -1.0,
+     "color": "#FFEE05"
+    },
+    "awayCompetitor": {
+     "id": 571,
+     "name": "הפועל פתח תקוה",
+     "symbolicName": "HPT",
+     "score": -1.0,
+     "color": "#2D4585"
+    }
+   },
+   {
+    "id": 4739284,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-11-28T18:15:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 11,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 559,
+     "name": "בית\"ר ירושלים",
+     "symbolicName": "BEI",
+     "score": -1.0,
+     "color": "#FDC90D"
+    },
+    "awayCompetitor": {
+     "id": 614,
+     "name": "הפועל ירושלים",
+     "symbolicName": "HJE",
+     "score": -1.0,
+     "color": "#FF0000"
+    }
+   },
+   {
+    "id": 4739286,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-11-30T18:00:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 11,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 560,
+     "name": "מכבי נתניה",
+     "symbolicName": "NET",
+     "score": -1.0,
+     "color": "#FFFF00"
+    },
+    "awayCompetitor": {
+     "id": 579,
+     "name": "הפועל באר שבע",
+     "symbolicName": "HBS",
+     "score": -1.0,
+     "color": "#FF0000"
+    }
+   },
+   {
+    "id": 4739278,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-01T17:30:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 12,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 606,
+     "name": "עירוני טבריה",
+     "symbolicName": "ITB",
+     "score": -1.0,
+     "color": "#7f97ab"
+    },
+    "awayCompetitor": {
+     "id": 574,
+     "name": "הפועל רמת גן",
+     "symbolicName": "HRG",
+     "score": -1.0,
+     "color": "#FF0000"
+    }
+   },
+   {
+    "id": 4739277,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-01T17:45:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 12,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 614,
+     "name": "הפועל ירושלים",
+     "symbolicName": "HJE",
+     "score": -1.0,
+     "color": "#FF0000"
+    },
+    "awayCompetitor": {
+     "id": 575,
+     "name": "הפועל חיפה",
+     "symbolicName": "HHA",
+     "score": -1.0,
+     "color": "#DD0301"
+    }
+   },
+   {
+    "id": 4739280,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-01T17:45:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 12,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 564,
+     "name": "מכבי פתח תקוה",
+     "symbolicName": "MPT",
+     "score": -1.0,
+     "color": "#000099"
+    },
+    "awayCompetitor": {
+     "id": 571,
+     "name": "הפועל פתח תקוה",
+     "symbolicName": "HPT",
+     "score": -1.0,
+     "color": "#2D4585"
+    }
+   },
+   {
+    "id": 4739279,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-01T18:00:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 12,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 563,
+     "name": "עירוני קרית שמונה",
+     "symbolicName": "IKS",
+     "score": -1.0,
+     "color": "#1A4CA1"
+    },
+    "awayCompetitor": {
+     "id": 566,
+     "name": "מכבי תל אביב",
+     "symbolicName": "MTA",
+     "score": -1.0,
+     "color": "#FFEE05"
+    }
+   },
+   {
+    "id": 4739276,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-02T18:30:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 12,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 562,
+     "name": "מכבי חיפה",
+     "symbolicName": "MHA",
+     "score": -1.0,
+     "color": "#009900"
+    },
+    "awayCompetitor": {
+     "id": 559,
+     "name": "בית\"ר ירושלים",
+     "symbolicName": "BEI",
+     "score": -1.0,
+     "color": "#FDC90D"
+    }
+   },
+   {
+    "id": 4739275,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-03T17:45:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 12,
+    "hasTVNetworks": false,
+    "homeCompetitor": {
+     "id": 579,
+     "name": "הפועל באר שבע",
+     "symbolicName": "HBS",
+     "score": -1.0,
+     "color": "#FF0000"
+    },
+    "awayCompetitor": {
+     "id": 561,
+     "name": "בני סכנין",
+     "symbolicName": "BNS",
+     "score": -1.0,
+     "color": "#B90101"
+    }
+   },
+   {
+    "id": 4739274,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-03T18:00:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 12,
+    "hasTVNetworks": false,
+    "homeCompetitor": {
+     "id": 567,
+     "name": "הפועל תל אביב",
+     "symbolicName": "HTA",
+     "score": -1.0,
+     "color": "#CC0000"
+    },
+    "awayCompetitor": {
+     "id": 560,
+     "name": "מכבי נתניה",
+     "symbolicName": "NET",
+     "score": -1.0,
+     "color": "#FFFF00"
+    }
+   },
+   {
+    "id": 4739268,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-05T13:00:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 13,
+    "hasTVNetworks": false,
+    "homeCompetitor": {
+     "id": 566,
+     "name": "מכבי תל אביב",
+     "symbolicName": "MTA",
+     "score": -1.0,
+     "color": "#FFEE05"
+    },
+    "awayCompetitor": {
+     "id": 606,
+     "name": "עירוני טבריה",
+     "symbolicName": "ITB",
+     "score": -1.0,
+     "color": "#c7d0d8"
+    }
+   },
+   {
+    "id": 4739267,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-05T15:30:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 13,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 571,
+     "name": "הפועל פתח תקוה",
+     "symbolicName": "HPT",
+     "score": -1.0,
+     "color": "#2D4585"
+    },
+    "awayCompetitor": {
+     "id": 563,
+     "name": "עירוני קרית שמונה",
+     "symbolicName": "IKS",
+     "score": -1.0,
+     "color": "#1A4CA1"
+    }
+   },
+   {
+    "id": 4739269,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-05T16:00:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 13,
+    "hasTVNetworks": true,
+    "homeCompetitor": {
+     "id": 574,
+     "name": "הפועל רמת גן",
+     "symbolicName": "HRG",
+     "score": -1.0,
+     "color": "#FF0000"
+    },
+    "awayCompetitor": {
+     "id": 614,
+     "name": "הפועל ירושלים",
+     "symbolicName": "HJE",
+     "score": -1.0,
+     "color": "#FF0000"
+    }
+   },
+   {
+    "id": 4739270,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-05T17:30:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 13,
+    "hasTVNetworks": false,
+    "homeCompetitor": {
+     "id": 575,
+     "name": "הפועל חיפה",
+     "symbolicName": "HHA",
+     "score": -1.0,
+     "color": "#DD0301"
+    },
+    "awayCompetitor": {
+     "id": 562,
+     "name": "מכבי חיפה",
+     "symbolicName": "MHA",
+     "score": -1.0,
+     "color": "#009900"
+    }
+   },
+   {
+    "id": 4739271,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-06T18:30:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 13,
+    "hasTVNetworks": false,
+    "homeCompetitor": {
+     "id": 559,
+     "name": "בית\"ר ירושלים",
+     "symbolicName": "BEI",
+     "score": -1.0,
+     "color": "#FDC90D"
+    },
+    "awayCompetitor": {
+     "id": 579,
+     "name": "הפועל באר שבע",
+     "symbolicName": "HBS",
+     "score": -1.0,
+     "color": "#FF0000"
+    }
+   },
+   {
+    "id": 4739273,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-07T17:45:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 13,
+    "hasTVNetworks": false,
+    "homeCompetitor": {
+     "id": 560,
+     "name": "מכבי נתניה",
+     "symbolicName": "NET",
+     "score": -1.0,
+     "color": "#FFFF00"
+    },
+    "awayCompetitor": {
+     "id": 564,
+     "name": "מכבי פתח תקוה",
+     "symbolicName": "MPT",
+     "score": -1.0,
+     "color": "#000099"
+    }
+   },
+   {
+    "id": 4739272,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-07T18:00:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 13,
+    "hasTVNetworks": false,
+    "homeCompetitor": {
+     "id": 561,
+     "name": "בני סכנין",
+     "symbolicName": "BNS",
+     "score": -1.0,
+     "color": "#B90101"
+    },
+    "awayCompetitor": {
+     "id": 567,
+     "name": "הפועל תל אביב",
+     "symbolicName": "HTA",
+     "score": -1.0,
+     "color": "#CC0000"
+    }
+   },
+   {
+    "id": 4739265,
+    "sportId": 1,
+    "competitionId": 42,
+    "startTime": "2026-12-11T12:00:00+00:00",
+    "statusGroup": 2,
+    "statusText": "טרם החל",
+    "gameTime": -1.0,
+    "roundNum": 14,
+    "hasTVNetworks": false,
+    "homeCompetitor": {
+     "id": 571,
+     "name": "הפועל פתח תקוה",
+     "symbolicName": "HPT",
+     "score": -1.0,
+     "color": "#2D4585"
+    },
+    "awayCompetitor": {
+     "id": 606,
+     "name": "עירוני טבריה",
+     "symbolicName": "ITB",
+     "score": -1.0,
+     "color": "#c7d0d8"
+    }
+   }
+  ]
+ },
+ "game": {
+  "4739276": {
+   "game": {
+    "id": 4739276,
+    "tvNetworks": [
+     {
+      "id": 3,
+      "type": 1,
+      "name": "ספורט 5",
+      "countryId": 6,
+      "bookmakerId": 0,
+      "imageVersion": 1
+     }
+    ]
+   }
+  },
+  "4739277": {
+   "game": {
+    "id": 4739277,
+    "tvNetworks": [
+     {
+      "id": 5549,
+      "type": 1,
+      "name": "ספורט 5 Stars",
+      "countryId": 6,
+      "website": "",
+      "bookmakerId": 0,
+      "imageVersion": 1
+     }
+    ]
+   }
+  },
+  "4739283": {
+   "game": {
+    "id": 4739283,
+    "tvNetworks": [
+     {
+      "id": 5549,
+      "type": 1,
+      "name": "ספורט 5 Stars",
+      "countryId": 6,
+      "website": "",
+      "bookmakerId": 0,
+      "imageVersion": 1
+     }
+    ]
+   }
+  },
+  "4739285": {
+   "game": {
+    "id": 4739285,
+    "tvNetworks": [
+     {
+      "id": 5273,
+      "type": 1,
+      "name": "ספורט 3",
+      "countryId": 6,
+      "website": "https://sport1.maariv.co.il/",
+      "bookmakerId": 0,
+      "imageVersion": 1
+     }
+    ]
+   }
+  }
+ }
+}

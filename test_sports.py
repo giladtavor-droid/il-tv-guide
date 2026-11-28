@@ -1,4 +1,6 @@
 """בדיקות לפונקציות הטהורות של sports.py (בלי רשת). הרצה: python -m unittest test_sports -v"""
+import json
+import os
 import unittest
 
 import sports
@@ -150,6 +152,93 @@ class Build(unittest.TestCase):
     def test_a_run_that_brought_almost_nothing_is_refused(self):
         self.assertTrue(sports.too_little({"games": [], "tables": {}}))
         self.assertFalse(sports.too_little({"games": [1] * 20, "tables": {"42": [1]}}))
+
+
+class Tv(unittest.TestCase):
+    """ערוץ השידור של כל משחק ("tv"), מנתונים אמיתיים של 28.11.2026 (testdata/365-2026-11-28.json)."""
+
+    NOW = sports.dt.datetime(2026, 11, 28, 12, 45, tzinfo=sports.UTC)
+
+    @classmethod
+    def setUpClass(cls):
+        here = os.path.dirname(os.path.abspath(__file__))
+        with open(os.path.join(here, "testdata", "365-2026-11-28.json"), encoding="utf-8") as f:
+            cls.real = json.load(f)
+
+    def run_build(self, fail=()):
+        asked = []
+
+        def get(path):
+            if "/standings/" in path:
+                return {"standings": []}
+            if path.startswith("/games/current/"):
+                return self.real["games"]
+            raise AssertionError("unexpected " + path)
+
+        def get_one(path):
+            asked.append(path)
+            gid = path.rsplit("gameId=", 1)[1]
+            if gid in fail:
+                raise OSError("down")
+            return self.real["game"].get(gid, {"game": {"id": int(gid)}})
+
+        doc = sports.build(get, [sports.Comp(42, "ליגת העל", 1)], now=self.NOW, get_one=get_one)
+        return {g["id"]: g for g in doc["games"]}, asked
+
+    def test_the_channel_365scores_names_is_written(self):
+        games, _ = self.run_build()
+        self.assertEqual(["ספורט 3"], games[4739285]["tv"])         # בני סכנין - מכבי חיפה, 28.11 15:00
+        self.assertEqual(["ספורט 5 Stars"], games[4739283]["tv"])   # הפועל חיפה - עירוני טבריה, 18:00
+        self.assertEqual(["ספורט 5"], games[4739276]["tv"])         # מכבי חיפה - בית"ר, 2.12
+
+    def test_the_game_is_asked_for_israel(self):
+        _, asked = self.run_build()
+        self.assertIn("/game/?appTypeId=5&langId=2&userCountryId=6&gameId=4739285", asked)
+
+    def test_only_games_still_to_come_are_asked(self):
+        _, asked = self.run_build()
+        ids = {int(p.rsplit("=", 1)[1]) for p in asked}
+        self.assertIn(4739285, ids)                      # on now
+        self.assertIn(4739270, ids)                      # 5.12
+        self.assertNotIn(4739265, ids)                   # 11.12, more than 8 days ahead
+        self.assertEqual(len(ids), len(asked))           # once each
+
+    def test_no_channel_yet_writes_no_key(self):
+        games, _ = self.run_build()
+        self.assertNotIn("tv", games[4739270])           # הפועל חיפה - מכבי חיפה, 5.12: not decided yet
+        self.assertNotIn("tv", games[4739265])           # not asked
+
+    def test_a_game_that_is_over_is_not_asked(self):
+        over = {"id": 1, "state": "post", "start": "2026-11-28T12:00:00Z"}
+        self.assertFalse(sports.wants_tv(over, self.NOW))
+        self.assertTrue(sports.wants_tv(dict(over, state="in"), self.NOW))
+        self.assertFalse(sports.wants_tv(dict(over, state="pre", start="2026-11-28T08:00:00Z"), self.NOW))
+        self.assertFalse(sports.wants_tv(dict(over, state="pre", start=None), self.NOW))
+
+    def test_a_failed_game_does_not_take_the_others_with_it(self):
+        games, _ = self.run_build(fail={"4739285"})
+        self.assertNotIn("tv", games[4739285])
+        self.assertEqual(["ספורט 5 Stars"], games[4739283]["tv"])
+        self.assertEqual(21, len(games))
+
+    def test_the_names_are_read_as_written_without_repeats(self):
+        raw = {"game": {"tvNetworks": [{"name": " ספורט 5 "}, {"name": "ספורט 5"}, {"name": ""}, {}, None, {"name": 7}]}}
+        self.assertEqual(["ספורט 5"], sports.parse_tv(raw))
+        self.assertEqual([], sports.parse_tv({}))
+        self.assertEqual([], sports.parse_tv({"game": {"tvNetworks": None}}))
+
+    def test_the_file_stays_readable_by_the_old_app(self):
+        """The other keys of a game are as before: "tv" is only added."""
+        games, _ = self.run_build()
+        g = games[4739285]
+        for key in ("id", "comp", "start", "state", "home", "away", "round"):
+            self.assertIn(key, g)
+        self.assertEqual("2026-11-28T13:00:00Z", g["start"])
+
+    def test_requests_are_capped(self):
+        games = [{"id": i, "state": "pre", "start": "2026-11-29T12:00:00Z"} for i in range(200)]
+        asked = sports.add_tv(games, lambda p: {"game": {"tvNetworks": [{"name": "ספורט 1"}]}}, self.NOW)
+        self.assertEqual(sports.TV_MAX, asked)
 
 
 if __name__ == "__main__":

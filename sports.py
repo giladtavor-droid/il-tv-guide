@@ -12,6 +12,8 @@
 הלייב (תוצאה ודקה תוך כדי משחק) **לא** עובר כאן: הוא נקרא ישירות מהמכשיר, כי רענון של חמש שניות
 לא עובר דרך קובץ שמתפרסם כמה פעמים ביום.
 
+ערוץ השידור של כל משחק שעוד לא נגמר ("tv": ["ספורט 3"]) נקרא ממשחק בודד של 365Scores (ראו add_tv).
+
 הרצה:  python sports.py [out_dir]     (ברירת מחדל: dist)
 פלט:    il-sports.json
 """
@@ -162,12 +164,82 @@ def parse_table(raw):
     return out
 
 
-def build(get, comps=None):
+# ----------------------------------------------------------------------------- ערוצי השידור
+#
+# 365Scores כותב לכל משחק ישראלי באיזה ערוץ הוא משודר ("ספורט 3", "ספורט 5 Stars"), אבל רק בתשובה של משחק בודד
+# (game), ורק כשמבקשים את ישראל (userCountryId=6): בלי המדינה tvNetworks חסר, ורשימת המשחקים עונה תמיד
+# hasTVNetworks=false (נמדד 28.11.2026). האפליקציה שמה את הערוץ הזה ראשון, לפני כל ניחוש מלוח השידורים או קישור
+# שמור (2026-11-28, החלטת המשתמש: משחק של מכבי חיפה הוצג בערוץ הלא נכון).
+#
+# המפתח "tv" חדש ואופציונלי: גרסאות קודמות של האפליקציה מתעלמות ממנו, וכשהוא חסר (אין עדיין ערוץ, הבקשה נכשלה)
+# האפליקציה עובדת כמו קודם.
+
+ISRAEL = 6
+# משחקים שעוד לא נגמרו, מארבע שעות אחורה (משחק חי) ועד שמונה ימים קדימה: מה שערוץ יכול עוד להראות.
+TV_BACK = dt.timedelta(hours=4)
+TV_AHEAD = dt.timedelta(days=8)
+# תקרה לבקשות בריצה אחת (בערך 40 בשבוע רגיל), כדי שתקלה לא תהפוך למאות בקשות.
+TV_MAX = 80
+
+
+def tv_path(game_id):
+    return "/game/?appTypeId=5&langId=2&userCountryId=%d&gameId=%s" % (ISRAEL, game_id)
+
+
+def parse_tv(raw):
+    """תשובת game -> שמות הערוצים שמשדרים את המשחק, בלי כפילויות. ריק כשאין."""
+    out = []
+    for n in ((raw or {}).get("game") or {}).get("tvNetworks") or []:
+        name = (n or {}).get("name") if isinstance(n, dict) else None
+        name = name.strip() if isinstance(name, str) else ""
+        if name and name not in out:
+            out.append(name)
+    return out
+
+
+def _start(g):
+    try:
+        return dt.datetime.strptime(g["start"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
+def wants_tv(g, now):
+    """משחק שעוד לא נגמר, בחלון שערוץ יכול עוד להראות בו."""
+    if g.get("state") == "post" or g.get("id") is None:
+        return False
+    s = _start(g)
+    return s is not None and now - TV_BACK <= s <= now + TV_AHEAD
+
+
+def add_tv(games, get, now):
+    """מוסיף "tv" (רשימת שמות) לכל משחק בחלון שיש לו ערוץ. משחק שהבקשה שלו נכשלה נשאר בלי המפתח, והשאר ממשיכים.
+    מחזיר כמה בקשות נשלחו."""
+    asked = 0
+    for g in games:
+        if asked >= TV_MAX:
+            break
+        if not wants_tv(g, now):
+            continue
+        asked += 1
+        try:
+            names = parse_tv(get(tv_path(g["id"])))
+        except Exception as e:
+            print("ערוץ למשחק %s: %s" % (g.get("id"), e), file=sys.stderr)
+            continue
+        if names:
+            g["tv"] = names
+    return asked
+
+
+def build(get, comps=None, now=None, get_one=None):
     """המסמך כולו. [get] מוזרק כדי שאפשר יהיה לבדוק בלי רשת.
 
     תחרות שנפלה לא מפילה את השאר: היא נרשמת ב-failed, ומה שכבר נאסף נשאר.
+    [get_one]: הבקשה לערוץ של משחק בודד (ברירת מחדל: [get]). [now]: לבדיקות.
     """
     comps = COMPETITIONS if comps is None else comps
+    now = now or dt.datetime.now(UTC)
     games, tables, failed = [], {}, []
     for c in comps:
         try:
@@ -178,6 +250,7 @@ def build(get, comps=None):
         except Exception as e:
             print("%s (%d): %s" % (c.he, c.id, e), file=sys.stderr)
             failed.append(c.id)
+    add_tv(games, get_one or get, now)
     return {
         "built": dt.datetime.now(UTC).isoformat(timespec="seconds"),
         "competitions": [{"id": c.id, "name": c.he, "sport": c.sport} for c in comps],
@@ -195,8 +268,10 @@ def too_little(doc):
 def main():
     out_dir = sys.argv[1] if len(sys.argv) > 1 else "dist"
     os.makedirs(out_dir, exist_ok=True)
-    doc = build(fetch)
-    print("%d משחקים, %d טבלאות, %d נפלו" % (len(doc["games"]), len(doc["tables"]), len(doc["failed"])))
+    # ערוץ של משחק בודד: ניסיון אחד, כדי שתקלה לא תעכב את הריצה (המשחק פשוט נשאר בלי "tv").
+    doc = build(fetch, get_one=lambda path: fetch(path, tries=1))
+    print("%d משחקים, %d טבלאות, %d נפלו, %d עם ערוץ שידור" % (len(doc["games"]), len(doc["tables"]), len(doc["failed"]),
+                                                            sum(1 for g in doc["games"] if g.get("tv"))))
     if too_little(doc):
         print("מעט מדי: לא נכתב קובץ", file=sys.stderr)
         return 1
