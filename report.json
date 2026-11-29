@@ -1,29 +1,29 @@
 {
- "built": "2026-11-29T09:09:48+00:00",
+ "built": "2026-11-29T21:25:03+00:00",
  "sources": {
   "freetv": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.3,
+   "seconds": 10.5,
    "until": null
   },
   "cellcom": {
    "channels": 143,
-   "programmes": 33518,
-   "seconds": 15.6,
-   "until": "2026-12-15T10:00+00:00"
+   "programmes": 33806,
+   "seconds": 15.1,
+   "until": "2026-12-15T23:00+00:00"
   },
   "yes": {
-   "channels": 134,
-   "programmes": 28037,
-   "seconds": 37.8,
+   "channels": 132,
+   "programmes": 27718,
+   "seconds": 36.5,
    "until": "2026-12-06T01:00+00:00"
   },
   "epgshare": {
    "channels": 107,
-   "programmes": 9941,
-   "seconds": 0.4,
-   "until": "2026-12-02T01:00+00:00"
+   "programmes": 10556,
+   "seconds": 0.6,
+   "until": "2026-12-02T06:15+00:00"
   },
   "openepg": {
    "channels": 38,
@@ -558,7 +558,7 @@
  },
  "yes_numbers_from_previous_run": false,
  "channels": 267,
- "programmes": 59798,
+ "programmes": 60141,
  "per_channel": {
   "baby": {
    "source": "cellcom",
@@ -583,7 +583,7 @@
   "daystar": {
    "source": "cellcom",
    "title": "DAYSTAR",
-   "until": "2026-12-04T21:59+00:00"
+   "until": "2026-12-11T21:59+00:00"
   },
   "discovery": {
    "source": "cellcom",
@@ -601,9 +601,9 @@
    "until": "2026-12-08T22:10+00:00"
   },
   "echannel": {
-   "source": "openepg",
-   "title": "E ערוץ הבידור.il",
-   "until": "2026-12-01T09:47+00:00"
+   "source": "epgshare",
+   "title": "ערוץ הבידור E",
+   "until": "2026-12-02T00:33+00:00"
   },
   "ego": {
    "source": "yes",
@@ -633,7 +633,7 @@
   "ftv": {
    "source": "epgshare",
    "title": "ערוץ האופנה FTV שידור חי",
-   "until": "2026-12-01T06:15+00:00"
+   "until": "2026-12-02T06:15+00:00"
   },
   "history": {
    "source": "yes",
@@ -666,9 +666,9 @@
    "until": "2026-12-01T10:21+00:00"
   },
   "hotisraeli": {
-   "source": "openepg",
-   "title": "הוט בידור ישראלי.il",
-   "until": "2026-12-01T09:19+00:00"
+   "source": "epgshare",
+   "title": "הוט בידור ישראלי",
+   "until": "2026-12-02T00:20+00:00"
   },
   "i24ar": {
    "source": "cellcom",
@@ -683,7 +683,7 @@
   "i24fr": {
    "source": "cellcom",
    "title": "i24NEWS FRENCH",
-   "until": "2026-12-15T10:00+00:00"
+   "until": "2026-12-15T21:30+00:00"
   },
   "i24he": {
    "source": "cellcom",
@@ -726,9 +726,9 @@
    "until": "2026-12-06T21:59+00:00"
   },
   "mtv": {
-   "source": "openepg",
-   "title": "MTV.il",
-   "until": "2026-12-01T09:20+00:00"
+   "source": "yes",
+   "title": "MTV (MTV Music)",
+   "until": "2026-12-01T04:00+00:00"
   },
   "music24": {
    "source": "cellcom",
@@ -738,7 +738,7 @@
   "natgeo": {
    "source": "cellcom",
    "title": "נשיונל ג'יאוגרפיק",
-   "until": "2026-12-11T21:59+00:00"
+   "until": "2026-12-15T21:59+00:00"
   },
   "natgeowild": {
    "source": "cellcom",
@@ -773,7 +773,7 @@
   "onedoco": {
    "source": "cellcom",
    "title": "ONE DOCO",
-   "until": "2026-12-02T21:59+00:00"
+   "until": "2026-12-08T21:59+00:00"
   },
   "oneedge": {
    "source": "yes",
@@ -856,14 +856,14 @@
    "until": "2026-12-05T04:00+00:00"
   },
   "viva": {
-   "source": "openepg",
-   "title": "ערוץ ויוה.il",
-   "until": "2026-12-01T09:47+00:00"
+   "source": "epgshare",
+   "title": "ערוץ ויוה שידור חי",
+   "until": "2026-12-02T00:21+00:00"
   },
   "vivapremium": {
    "source": "epgshare",
    "title": "ויוה פרימיום",
-   "until": "2026-12-01T05:45+00:00"
+   "until": "2026-12-02T05:55+00:00"
   },
   "x.": {
    "source": "cellcom",
@@ -913,7 +913,7 @@
   "x.animalplanet": {
    "source": "cellcom",
    "title": "animal planet",
-   "until": "2026-12-15T09:20+00:00"
+   "until": "2026-12-15T22:00+00:00"
   },
   "x.arte": {
    "source": "yes",
@@ -1083,7 +1083,7 @@
   "x.gbnews": {
    "source": "cellcom",
    "title": "GBNews",
-   "until": "2026-12-15T09:30+00:00"
+   "until": "2026-12-15T23:00+00:00"
   },
   "x.goodlife+": {
    "source": "cellcom",
@@ -1383,7 +1383,7 @@
   "x.sportedge": {
    "source": "cellcom",
    "title": "SPORT EDGE",
-   "until": "2026-12-02T21:59+00:00"
+   "until": "2026-12-05T22:34+00:00"
   },
   "x.stylechannel": {
    "source": "yes",
@@ -1428,7 +1428,7 @@
   "x.tvci": {
    "source": "cellcom",
    "title": "TVCI",
-   "until": "2026-12-06T22:30+00:00"
+   "until": "2026-12-07T22:10+00:00"
   },
   "x.tve": {
    "source": "yes",
@@ -1523,7 +1523,7 @@
   "x.zoomtoon": {
    "source": "cellcom",
    "title": "ZOOM Toon",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.בית+": {
    "source": "cellcom",
@@ -1578,7 +1578,7 @@
   "x.יםתיכוני2": {
    "source": "cellcom",
    "title": "ים תיכוני 2",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.כאן88": {
    "source": "cellcom",
@@ -1628,7 +1628,7 @@
   "x.מוזיקהil": {
    "source": "cellcom",
    "title": "מוזיקה il",
-   "until": "2026-12-15T09:30+00:00"
+   "until": "2026-12-15T22:30+00:00"
   },
   "x.סלקום+דוקו": {
    "source": "cellcom",
@@ -1686,19 +1686,19 @@
    "until": "2026-12-06T21:59+00:00"
   },
   "x.ערוץ3": {
-   "source": "openepg",
-   "title": "ערוץ 3.il",
-   "until": "2026-12-01T09:54+00:00"
+   "source": "epgshare",
+   "title": "ערוץ 3 שידור חי",
+   "until": "2026-12-02T00:16+00:00"
   },
   "x.ערוץ8": {
-   "source": "openepg",
-   "title": "ערוץ 8.il",
-   "until": "2026-12-01T09:20+00:00"
+   "source": "epgshare",
+   "title": "ערוץ 8 שידור חי",
+   "until": "2026-12-02T00:30+00:00"
   },
   "x.ערוץדוקופשע": {
    "source": "cellcom",
    "title": "ערוץ דוקו פשע",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.ערוץהאהבה": {
    "source": "cellcom",
@@ -1803,17 +1803,17 @@
   "x.ערוץהנופש": {
    "source": "cellcom",
    "title": "ערוץ הנופש",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.ערוץהסרטיםהיםתיכוני1": {
    "source": "cellcom",
    "title": "ערוץ הסרטים הים תיכוני 1",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.ערוץהסרטיםהיםתיכוני2": {
    "source": "cellcom",
    "title": "ערוץ הסרטים הים תיכוני 2",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.ערוץהקולנועהישראלי": {
    "source": "cellcom",
