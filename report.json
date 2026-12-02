@@ -1,35 +1,35 @@
 {
- "built": "2026-12-01T17:55:13+00:00",
+ "built": "2026-12-02T11:56:22+00:00",
  "sources": {
   "freetv": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.7,
+   "seconds": 10.2,
    "until": null
   },
   "cellcom": {
    "channels": 143,
-   "programmes": 37809,
-   "seconds": 16.8,
-   "until": "2026-12-17T20:25+00:00"
+   "programmes": 38681,
+   "seconds": 19.6,
+   "until": "2026-12-19T21:59+00:00"
   },
   "yes": {
-   "channels": 143,
-   "programmes": 29162,
-   "seconds": 38.0,
-   "until": "2026-12-08T01:00+00:00"
+   "channels": 135,
+   "programmes": 26917,
+   "seconds": 34.9,
+   "until": "2026-12-09T01:00+00:00"
   },
   "epgshare": {
    "channels": 107,
    "programmes": 11107,
-   "seconds": 0.4,
-   "until": "2026-12-04T22:30+00:00"
+   "seconds": 0.5,
+   "until": "2026-12-05T23:00+00:00"
   },
   "openepg": {
    "channels": 38,
-   "programmes": 2261,
-   "seconds": 1.0,
-   "until": "2026-12-03T10:15+00:00"
+   "programmes": 1842,
+   "seconds": 0.9,
+   "until": "2026-12-03T23:00+00:00"
   }
  },
  "yes_numbers": {
@@ -558,12 +558,12 @@
  },
  "yes_numbers_from_previous_run": false,
  "channels": 267,
- "programmes": 65184,
+ "programmes": 64538,
  "per_channel": {
   "baby": {
    "source": "cellcom",
    "title": "בייבי",
-   "until": "2026-12-08T22:00+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "ch16": {
    "source": "yes",
@@ -588,27 +588,27 @@
   "discovery": {
    "source": "cellcom",
    "title": "Discovery",
-   "until": "2026-12-11T21:59+00:00"
+   "until": "2026-12-11T22:05+00:00"
   },
   "disney": {
    "source": "cellcom",
    "title": "דיסני",
-   "until": "2026-12-08T22:06+00:00"
+   "until": "2026-12-09T22:06+00:00"
   },
   "disneyjunior": {
    "source": "cellcom",
    "title": "דיסני ג'וניור",
-   "until": "2026-12-08T22:10+00:00"
+   "until": "2026-12-09T22:10+00:00"
   },
   "echannel": {
    "source": "epgshare",
    "title": "ערוץ הבידור E",
-   "until": "2026-12-04T21:25+00:00"
+   "until": "2026-12-05T21:25+00:00"
   },
   "ego": {
    "source": "yes",
    "title": "EGO",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:26+00:00"
   },
   "eurosport1": {
    "source": "cellcom",
@@ -633,7 +633,7 @@
   "ftv": {
    "source": "epgshare",
    "title": "ערוץ האופנה FTV שידור חי",
-   "until": "2026-12-04T06:15+00:00"
+   "until": "2026-12-05T06:15+00:00"
   },
   "history": {
    "source": "yes",
@@ -643,37 +643,37 @@
   "hop": {
    "source": "yes",
    "title": "HOP",
-   "until": "2026-12-08T01:00+00:00"
+   "until": "2026-12-09T01:00+00:00"
   },
   "hopchildhood": {
    "source": "yes",
    "title": "HOP! Childhood",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "hotcinema1": {
    "source": "openepg",
    "title": "הוט סינמה 1.il",
-   "until": "2026-12-03T09:50+00:00"
+   "until": "2026-12-03T21:55+00:00"
   },
   "hotcinema2": {
    "source": "openepg",
    "title": "הוט סינמה 2.il",
-   "until": "2026-12-03T09:50+00:00"
+   "until": "2026-12-03T21:28+00:00"
   },
   "hotcinema3": {
    "source": "openepg",
    "title": "הוט סינמה 3.il",
-   "until": "2026-12-03T09:53+00:00"
+   "until": "2026-12-03T22:10+00:00"
   },
   "hotisraeli": {
    "source": "epgshare",
    "title": "הוט בידור ישראלי",
-   "until": "2026-12-04T21:40+00:00"
+   "until": "2026-12-05T21:40+00:00"
   },
   "i24ar": {
    "source": "cellcom",
    "title": "i24NEWS ARABIC",
-   "until": "2026-12-08T22:30+00:00"
+   "until": "2026-12-09T22:30+00:00"
   },
   "i24en": {
    "source": "cellcom",
@@ -683,12 +683,12 @@
   "i24fr": {
    "source": "cellcom",
    "title": "i24NEWS FRENCH",
-   "until": "2026-12-17T18:00+00:00"
+   "until": "2026-12-18T12:00+00:00"
   },
   "i24he": {
    "source": "cellcom",
    "title": "עברית i24",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "junior": {
    "source": "cellcom",
@@ -703,22 +703,22 @@
   "kanedu": {
    "source": "cellcom",
    "title": "כאן חינוכית",
-   "until": "2026-12-17T18:12+00:00"
+   "until": "2026-12-18T12:10+00:00"
   },
   "keshet12": {
    "source": "cellcom",
    "title": "קשת",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "knesset": {
    "source": "cellcom",
    "title": "ערוץ הכנסת",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "luli": {
    "source": "yes",
    "title": "Luli",
-   "until": "2026-12-07T22:01+00:00"
+   "until": "2026-12-08T22:04+00:00"
   },
   "makan": {
    "source": "cellcom",
@@ -738,37 +738,37 @@
   "natgeo": {
    "source": "cellcom",
    "title": "נשיונל ג'יאוגרפיק",
-   "until": "2026-12-17T18:13+00:00"
+   "until": "2026-12-18T21:59+00:00"
   },
   "natgeowild": {
    "source": "cellcom",
    "title": "נשיונל ג'יאוגרפיק WILD",
-   "until": "2026-12-08T22:13+00:00"
+   "until": "2026-12-10T22:39+00:00"
   },
   "nickelodeon": {
    "source": "yes",
    "title": "Nickelodeon",
-   "until": "2026-12-07T22:14+00:00"
+   "until": "2026-12-08T22:08+00:00"
   },
   "nickjunior": {
    "source": "yes",
    "title": "NICK Junior",
-   "until": "2026-12-07T22:05+00:00"
+   "until": "2026-12-08T22:04+00:00"
   },
   "now14": {
    "source": "cellcom",
    "title": "ערוץ 14",
-   "until": "2026-12-08T22:10+00:00"
+   "until": "2026-12-09T22:40+00:00"
   },
   "one": {
    "source": "cellcom",
    "title": "ONE",
-   "until": "2026-12-08T23:15+00:00"
+   "until": "2026-12-09T22:20+00:00"
   },
   "one2": {
    "source": "cellcom",
    "title": "ONE 2",
-   "until": "2026-12-08T23:40+00:00"
+   "until": "2026-12-10T00:00+00:00"
   },
   "onedoco": {
    "source": "cellcom",
@@ -778,37 +778,37 @@
   "oneedge": {
    "source": "yes",
    "title": "ONE EDGE",
-   "until": "2026-12-07T23:00+00:00"
+   "until": "2026-12-08T22:38+00:00"
   },
   "reshet13": {
    "source": "cellcom",
    "title": "רשת",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-11T22:00+00:00"
   },
   "sport1": {
    "source": "cellcom",
    "title": "ספורט 1",
-   "until": "2026-12-05T21:59+00:00"
+   "until": "2026-12-06T21:59+00:00"
   },
   "sport2": {
    "source": "cellcom",
    "title": "ספורט 2",
-   "until": "2026-12-05T21:59+00:00"
+   "until": "2026-12-06T21:59+00:00"
   },
   "sport3": {
    "source": "cellcom",
    "title": "ספורט 3",
-   "until": "2026-12-05T21:59+00:00"
+   "until": "2026-12-07T21:59+00:00"
   },
   "sport4": {
    "source": "cellcom",
    "title": "ספורט 4",
-   "until": "2026-12-05T21:59+00:00"
+   "until": "2026-12-07T21:59+00:00"
   },
   "sport5": {
    "source": "cellcom",
    "title": "Sport 5",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-10T21:59+00:00"
   },
   "sport54k": {
    "source": "cellcom",
@@ -818,12 +818,12 @@
   "sport5gold": {
    "source": "cellcom",
    "title": "Sport 5 GOLD",
-   "until": "2026-12-17T20:25+00:00"
+   "until": "2026-12-18T12:05+00:00"
   },
   "sport5live": {
    "source": "cellcom",
    "title": "Sport 5 LIVE",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "sport5max": {
    "source": "cellcom",
@@ -843,27 +843,27 @@
   "sport6": {
    "source": "cellcom",
    "title": "ספורט 6",
-   "until": "2026-12-05T21:59+00:00"
+   "until": "2026-12-06T21:59+00:00"
   },
   "teennick": {
    "source": "yes",
    "title": "TeenNick",
-   "until": "2026-12-07T22:18+00:00"
+   "until": "2026-12-08T22:17+00:00"
   },
   "travel": {
    "source": "yes",
    "title": "Travel Channel",
-   "until": "2026-12-07T22:42+00:00"
+   "until": "2026-12-08T22:01+00:00"
   },
   "viva": {
    "source": "epgshare",
    "title": "ערוץ ויוה שידור חי",
-   "until": "2026-12-04T21:47+00:00"
+   "until": "2026-12-05T21:47+00:00"
   },
   "vivapremium": {
    "source": "epgshare",
    "title": "ויוה פרימיום",
-   "until": "2026-12-04T05:21+00:00"
+   "until": "2026-12-05T05:47+00:00"
   },
   "x.": {
    "source": "cellcom",
@@ -893,7 +893,7 @@
   "x.1+1": {
    "source": "cellcom",
    "title": "1+1",
-   "until": "2026-12-07T21:59+00:00"
+   "until": "2026-12-13T22:00+00:00"
   },
   "x.102תלאביב": {
    "source": "cellcom",
@@ -903,17 +903,17 @@
   "x.24": {
    "source": "cellcom",
    "title": "Россия 24",
-   "until": "2026-12-08T22:00+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "x.8tv": {
    "source": "cellcom",
    "title": "8TV",
-   "until": "2026-12-08T22:50+00:00"
+   "until": "2026-12-09T22:50+00:00"
   },
   "x.animalplanet": {
    "source": "cellcom",
    "title": "animal planet",
-   "until": "2026-12-17T18:00+00:00"
+   "until": "2026-12-18T12:05+00:00"
   },
   "x.arte": {
    "source": "yes",
@@ -933,7 +933,7 @@
   "x.bober": {
    "source": "cellcom",
    "title": "Бобёр - bober",
-   "until": "2026-12-09T00:25+00:00"
+   "until": "2026-12-10T00:15+00:00"
   },
   "x.bollywoodmovies": {
    "source": "yes",
@@ -943,7 +943,7 @@
   "x.bollywoodseries": {
    "source": "yes",
    "title": "Bollywood Series",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.carousel": {
    "source": "yes",
@@ -953,17 +953,17 @@
   "x.cgtn": {
    "source": "yes",
    "title": "CGTN",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.cgtndoc": {
    "source": "yes",
    "title": "CGTN DOC",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.channel1rus": {
    "source": "yes",
    "title": "Channel 1 Rus",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:25+00:00"
   },
   "x.childhood": {
    "source": "yes",
@@ -973,7 +973,7 @@
   "x.childhoodsongs": {
    "source": "yes",
    "title": "Childhood songs",
-   "until": "2026-12-07T22:04+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.childrenchannel": {
    "source": "yes",
@@ -988,12 +988,12 @@
   "x.classiccomedies": {
    "source": "yes",
    "title": "Classic Comedies",
-   "until": "2026-12-07T22:23+00:00"
+   "until": "2026-12-08T22:23+00:00"
   },
   "x.cnn": {
    "source": "yes",
    "title": "CNN",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.ctc": {
    "source": "yes",
@@ -1003,17 +1003,17 @@
   "x.dailydrama": {
    "source": "yes",
    "title": "Daily Drama",
-   "until": "2026-12-07T22:25+00:00"
+   "until": "2026-12-08T22:25+00:00"
   },
   "x.designchannel": {
    "source": "yes",
    "title": "Design Channel (DIY)",
-   "until": "2026-12-07T22:09+00:00"
+   "until": "2026-12-08T22:28+00:00"
   },
   "x.domkino": {
    "source": "cellcom",
    "title": "Дом Кино - dom kino",
-   "until": "2026-12-07T21:59+00:00"
+   "until": "2026-12-09T22:10+00:00"
   },
   "x.domkinopremium": {
    "source": "cellcom",
@@ -1023,7 +1023,7 @@
   "x.e": {
    "source": "cellcom",
    "title": "E!",
-   "until": "2026-12-17T18:07+00:00"
+   "until": "2026-12-18T12:18+00:00"
   },
   "x.eco99fm": {
    "source": "cellcom",
@@ -1048,7 +1048,7 @@
   "x.foodnetwork": {
    "source": "cellcom",
    "title": "Food Network",
-   "until": "2026-12-08T22:00+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "x.foxnews": {
    "source": "yes",
@@ -1063,12 +1063,12 @@
   "x.france24": {
    "source": "yes",
    "title": "FRANCE 24",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.france24fr": {
    "source": "yes",
    "title": "France 24 fr",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.france3": {
    "source": "yes",
@@ -1078,32 +1078,32 @@
   "x.friday": {
    "source": "cellcom",
    "title": "!FRIDAY",
-   "until": "2026-12-09T00:40+00:00"
+   "until": "2026-12-09T23:50+00:00"
   },
   "x.gbnews": {
    "source": "cellcom",
    "title": "GBNews",
-   "until": "2026-12-17T18:00+00:00"
+   "until": "2026-12-18T12:00+00:00"
   },
   "x.goodlife+": {
    "source": "cellcom",
    "title": "GOOD LIFE+",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.greekmusic": {
    "source": "yes",
    "title": "Greek music (MAD World)",
    "until": "2026-12-06T22:00+00:00"
   },
-  "x.halatv": {
+  "x.gtv": {
    "source": "yes",
-   "title": "HALA TV (Ben)",
-   "until": "2026-12-07T22:00+00:00"
+   "title": "GTV",
+   "until": "2026-12-06T18:00+00:00"
   },
   "x.healthchannel": {
    "source": "yes",
    "title": "Health Channel",
-   "until": "2026-12-07T22:24+00:00"
+   "until": "2026-12-08T22:13+00:00"
   },
   "x.hidabroot": {
    "source": "yes",
@@ -1113,12 +1113,12 @@
   "x.homeandfamily": {
    "source": "yes",
    "title": "Home and Family",
-   "until": "2026-12-07T22:02+00:00"
+   "until": "2026-12-08T22:44+00:00"
   },
   "x.humorchannel": {
    "source": "yes",
    "title": "Humor Channel",
-   "until": "2026-12-07T22:11+00:00"
+   "until": "2026-12-08T22:09+00:00"
   },
   "x.humorchannel2": {
    "source": "yes",
@@ -1128,7 +1128,7 @@
   "x.idxtra": {
    "source": "yes",
    "title": "IDXTRA",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.ietv": {
    "source": "yes",
@@ -1138,17 +1138,17 @@
   "x.iltv": {
    "source": "cellcom",
    "title": "ILTV",
-   "until": "2026-12-08T22:00+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "x.indiandrama1": {
    "source": "yes",
    "title": "Indian Drama 1",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:38+00:00"
   },
   "x.indiandrama2": {
    "source": "yes",
    "title": "Indian Drama 2",
-   "until": "2026-12-07T22:15+00:00"
+   "until": "2026-12-08T22:04+00:00"
   },
   "x.israelidrama": {
    "source": "yes",
@@ -1163,17 +1163,17 @@
   "x.jimjam": {
    "source": "yes",
    "title": "JimJam",
-   "until": "2026-12-07T22:03+00:00"
+   "until": "2026-12-08T22:03+00:00"
   },
   "x.jimjamrus": {
    "source": "yes",
    "title": "JimJam RUS",
-   "until": "2026-12-07T22:03+00:00"
+   "until": "2026-12-08T22:03+00:00"
   },
   "x.kehilaty": {
    "source": "yes",
    "title": "Kehilaty (98)",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.kidsstarschannel": {
    "source": "yes",
@@ -1183,12 +1183,12 @@
   "x.lifestyle": {
    "source": "yes",
    "title": "LifeStyle",
-   "until": "2026-12-07T22:41+00:00"
+   "until": "2026-12-08T22:40+00:00"
   },
   "x.lovechannel": {
    "source": "yes",
    "title": "Love Channel",
-   "until": "2026-12-07T22:01+00:00"
+   "until": "2026-12-08T23:01+00:00"
   },
   "x.lubimoyakino": {
    "source": "cellcom",
@@ -1208,7 +1208,7 @@
   "x.mediterraneanchannel2": {
    "source": "yes",
    "title": "Mediterranean Channel 2",
-   "until": "2026-12-07T22:03+00:00"
+   "until": "2026-12-08T22:11+00:00"
   },
   "x.mediterraneanmovies1": {
    "source": "yes",
@@ -1228,7 +1228,7 @@
   "x.metv": {
    "source": "yes",
    "title": "METV",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.mezzo": {
    "source": "yes",
@@ -1273,7 +1273,7 @@
   "x.muzon": {
    "source": "cellcom",
    "title": "MUZON",
-   "until": "2026-12-09T00:00+00:00"
+   "until": "2026-12-10T00:00+00:00"
   },
   "x.nashekino": {
    "source": "yes",
@@ -1283,7 +1283,7 @@
   "x.nationalg": {
    "source": "yes",
    "title": "National G. HD IP Only",
-   "until": "2026-12-07T22:28+00:00"
+   "until": "2026-12-08T22:05+00:00"
   },
   "x.nationalgwild": {
    "source": "yes",
@@ -1293,7 +1293,7 @@
   "x.newsmax": {
    "source": "cellcom",
    "title": "NEWSMAX",
-   "until": "2026-12-08T22:00+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "x.ntvmir": {
    "source": "cellcom",
@@ -1313,12 +1313,12 @@
   "x.popupx": {
    "source": "yes",
    "title": "Pop up X",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.protv": {
    "source": "yes",
    "title": "PROTV",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.raz3": {
    "source": "yes",
@@ -1328,7 +1328,7 @@
   "x.realitychannel": {
    "source": "yes",
    "title": "Reality Channel (Reshet)",
-   "until": "2026-12-07T22:10+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.rentv": {
    "source": "yes",
@@ -1348,7 +1348,7 @@
   "x.rtr": {
    "source": "cellcom",
    "title": "РТР-Планета - RTR",
-   "until": "2026-12-07T21:59+00:00"
+   "until": "2026-12-14T21:59+00:00"
   },
   "x.rtvi": {
    "source": "cellcom",
@@ -1368,17 +1368,17 @@
   "x.skynews": {
    "source": "yes",
    "title": "Sky News",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.spanishdrama1": {
    "source": "yes",
    "title": "Spanish Drama 1",
-   "until": "2026-12-07T22:31+00:00"
+   "until": "2026-12-08T22:34+00:00"
   },
   "x.spanishdrama2": {
    "source": "yes",
    "title": "Spanish Drama 2",
-   "until": "2026-12-07T22:17+00:00"
+   "until": "2026-12-08T22:39+00:00"
   },
   "x.sportedge": {
    "source": "cellcom",
@@ -1398,12 +1398,12 @@
   "x.tht": {
    "source": "cellcom",
    "title": "THT",
-   "until": "2026-12-08T22:00+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "x.tlc": {
    "source": "yes",
    "title": "TLC",
-   "until": "2026-12-07T22:30+00:00"
+   "until": "2026-12-08T22:30+00:00"
   },
   "x.travel+": {
    "source": "cellcom",
@@ -1413,22 +1413,22 @@
   "x.turkishdrama": {
    "source": "yes",
    "title": "Turkish Drama",
-   "until": "2026-12-07T22:14+00:00"
+   "until": "2026-12-08T22:14+00:00"
   },
   "x.turkishdrama2": {
    "source": "yes",
    "title": "Turkish Drama 2",
-   "until": "2026-12-07T22:01+00:00"
+   "until": "2026-12-08T22:26+00:00"
   },
   "x.turkishdrama3": {
    "source": "yes",
    "title": "Turkish Drama 3",
-   "until": "2026-12-07T22:14+00:00"
+   "until": "2026-12-08T22:12+00:00"
   },
   "x.tvci": {
    "source": "cellcom",
    "title": "TVCI",
-   "until": "2026-12-08T22:10+00:00"
+   "until": "2026-12-09T22:10+00:00"
   },
   "x.tve": {
    "source": "yes",
@@ -1438,7 +1438,7 @@
   "x.tvgameshows": {
    "source": "yes",
    "title": "TV Game Shows",
-   "until": "2026-12-07T22:14+00:00"
+   "until": "2026-12-08T22:19+00:00"
   },
   "x.vacationchannel": {
    "source": "yes",
@@ -1448,22 +1448,22 @@
   "x.vivaistanbul": {
    "source": "yes",
    "title": "Viva Istanbul (Viva Plus)",
-   "until": "2026-12-06T22:14+00:00"
+   "until": "2026-12-08T22:09+00:00"
   },
   "x.vivalovestory": {
    "source": "yes",
    "title": "Viva Love Story (Viva Premium)",
-   "until": "2026-12-06T22:32+00:00"
+   "until": "2026-12-08T22:33+00:00"
   },
   "x.vivatelenovelas": {
    "source": "yes",
    "title": "Viva Telenovelas (Viva)",
-   "until": "2026-12-07T22:44+00:00"
+   "until": "2026-12-08T22:39+00:00"
   },
   "x.vivavintage": {
    "source": "yes",
    "title": "Viva Vintage",
-   "until": "2026-12-07T22:29+00:00"
+   "until": "2026-12-08T22:19+00:00"
   },
   "x.vox": {
    "source": "yes",
@@ -1473,7 +1473,7 @@
   "x.vremya": {
    "source": "yes",
    "title": "VREMYA",
-   "until": "2026-12-07T00:20+00:00"
+   "until": "2026-12-08T22:05+00:00"
   },
   "x.wiz": {
    "source": "yes",
@@ -1488,32 +1488,32 @@
   "x.worldaction2": {
    "source": "yes",
    "title": "World Action 2",
-   "until": "2026-12-07T22:43+00:00"
+   "until": "2026-12-08T22:39+00:00"
   },
   "x.yes+cinema": {
    "source": "yes",
    "title": "yes+ cinema",
-   "until": "2026-12-07T23:44+00:00"
+   "until": "2026-12-08T23:18+00:00"
   },
   "x.yes+dark": {
    "source": "yes",
    "title": "yes+ Dark",
-   "until": "2026-12-07T22:10+00:00"
+   "until": "2026-12-08T23:19+00:00"
   },
   "x.yes+diamonds": {
    "source": "yes",
    "title": "yes+ diamonds",
-   "until": "2026-12-07T23:26+00:00"
+   "until": "2026-12-08T23:10+00:00"
   },
   "x.yes+love": {
    "source": "yes",
    "title": "yes+ Love",
-   "until": "2026-12-07T22:45+00:00"
+   "until": "2026-12-08T22:56+00:00"
   },
   "x.zeetv": {
    "source": "yes",
    "title": "ZEETV",
-   "until": "2026-12-07T22:00+00:00"
+   "until": "2026-12-08T22:00+00:00"
   },
   "x.zoom": {
    "source": "cellcom",
@@ -1543,7 +1543,7 @@
   "x.ויוהאיסטנבול": {
    "source": "cellcom",
    "title": "ויוה איסטנבול",
-   "until": "2026-12-11T21:59+00:00"
+   "until": "2026-12-18T21:59+00:00"
   },
   "x.ויוהוינטג": {
    "source": "cellcom",
@@ -1553,17 +1553,17 @@
   "x.ויוהטלנובלות": {
    "source": "cellcom",
    "title": "ויוה טלנובלות",
-   "until": "2026-12-17T18:35+00:00"
+   "until": "2026-12-18T21:59+00:00"
   },
   "x.ויוהסיפוראהבה": {
    "source": "cellcom",
    "title": "ויוה סיפור אהבה",
-   "until": "2026-12-08T22:33+00:00"
+   "until": "2026-12-19T21:59+00:00"
   },
   "x.ילדותי": {
    "source": "cellcom",
    "title": "ילדותי",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.יםתיכוני": {
    "source": "cellcom",
@@ -1623,12 +1623,12 @@
   "x.לוגי": {
    "source": "cellcom",
    "title": "לוגי",
-   "until": "2026-12-08T22:15+00:00"
+   "until": "2026-12-09T22:15+00:00"
   },
   "x.מוזיקהil": {
    "source": "cellcom",
    "title": "מוזיקה il",
-   "until": "2026-12-17T19:00+00:00"
+   "until": "2026-12-18T12:30+00:00"
   },
   "x.סלקום+דוקו": {
    "source": "cellcom",
@@ -1688,12 +1688,12 @@
   "x.ערוץ3": {
    "source": "epgshare",
    "title": "ערוץ 3 שידור חי",
-   "until": "2026-12-04T21:15+00:00"
+   "until": "2026-12-05T21:15+00:00"
   },
   "x.ערוץ8": {
    "source": "epgshare",
    "title": "ערוץ 8 שידור חי",
-   "until": "2026-12-04T21:40+00:00"
+   "until": "2026-12-05T21:40+00:00"
   },
   "x.ערוץדוקופשע": {
    "source": "cellcom",
@@ -1743,12 +1743,12 @@
   "x.ערוץהדרמותהיומיות": {
    "source": "cellcom",
    "title": "ערוץ הדרמות היומיות",
-   "until": "2026-12-17T18:15+00:00"
+   "until": "2026-12-18T12:19+00:00"
   },
   "x.ערוץהדרמותהישראליות": {
    "source": "cellcom",
    "title": "ערוץ הדרמות הישראליות",
-   "until": "2026-12-08T22:28+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "x.ערוץהדרמותהספרדיות1": {
    "source": "cellcom",
@@ -1783,7 +1783,7 @@
   "x.ערוץהילדים": {
    "source": "cellcom",
    "title": "ערוץ הילדים",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.ערוץהכוכבים": {
    "source": "cellcom",
@@ -1798,7 +1798,7 @@
   "x.ערוץהמוסיקההיוונית": {
    "source": "cellcom",
    "title": "ערוץ המוסיקה היוונית",
-   "until": "2026-12-08T22:00+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "x.ערוץהנופש": {
    "source": "cellcom",
@@ -1818,7 +1818,7 @@
   "x.ערוץהקולנועהישראלי": {
    "source": "cellcom",
    "title": "ערוץ הקולנוע הישראלי",
-   "until": "2026-12-06T21:59+00:00"
+   "until": "2026-12-13T21:59+00:00"
   },
   "x.ערוץהקומדיותהקלאסיות": {
    "source": "cellcom",
@@ -1828,7 +1828,7 @@
   "x.ערוץהקריוקי": {
    "source": "cellcom",
    "title": "ערוץ הקריוקי",
-   "until": "2026-12-08T22:00+00:00"
+   "until": "2026-12-09T22:00+00:00"
   },
   "x.ערוץהריאליטי": {
    "source": "cellcom",
@@ -1848,47 +1848,47 @@
   "yesdocu": {
    "source": "yes",
    "title": "yes Docu HD",
-   "until": "2026-12-07T22:13+00:00"
+   "until": "2026-12-08T22:11+00:00"
   },
   "yesisraelicinema": {
    "source": "yes",
    "title": "yes Israeli Cinema HD IP only",
-   "until": "2026-12-06T05:09+00:00"
+   "until": "2026-12-08T22:21+00:00"
   },
   "yesmoviesaction": {
    "source": "yes",
    "title": "yes Movies Action",
-   "until": "2026-12-07T23:02+00:00"
+   "until": "2026-12-08T22:19+00:00"
   },
   "yesmoviescomedy": {
    "source": "yes",
    "title": "yes Movies Comedy",
-   "until": "2026-12-07T22:59+00:00"
+   "until": "2026-12-08T22:52+00:00"
   },
   "yesmoviesdrama": {
    "source": "yes",
    "title": "yes Movies Drama",
-   "until": "2026-12-07T22:45+00:00"
+   "until": "2026-12-08T23:18+00:00"
   },
   "yesmovieskids": {
    "source": "yes",
    "title": "yes Movies Kids",
-   "until": "2026-12-07T22:12+00:00"
+   "until": "2026-12-08T22:05+00:00"
   },
   "yestvaction": {
    "source": "yes",
    "title": "yes TV Action",
-   "until": "2026-12-07T21:31+00:00"
+   "until": "2026-12-08T21:30+00:00"
   },
   "yestvcomedy": {
    "source": "yes",
    "title": "yes TV Comedy",
-   "until": "2026-12-07T22:03+00:00"
+   "until": "2026-12-08T22:02+00:00"
   },
   "yestvdrama": {
    "source": "yes",
    "title": "yes TV Drama",
-   "until": "2026-12-07T22:13+00:00"
+   "until": "2026-12-08T22:17+00:00"
   },
   "yoyo": {
    "source": "cellcom",

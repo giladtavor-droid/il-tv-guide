@@ -1,281 +1,281 @@
 # לוח שידורים ישראלי — דוח ריצה
 
-נבנה: 2026-12-01T17:55:13+00:00
+נבנה: 2026-12-02T11:56:22+00:00
 
 | מקור | ערוצים | תוכניות | עד |
 |---|---|---|---|
 | freetv | 0 | 0 | - |
-| cellcom | 143 | 37809 | 2026-12-17 20:25 |
-| yes | 143 | 29162 | 2026-12-08 01:00 |
-| epgshare | 107 | 11107 | 2026-12-04 22:30 |
-| openepg | 38 | 2261 | 2026-12-03 10:15 |
+| cellcom | 143 | 38681 | 2026-12-19 21:59 |
+| yes | 135 | 26917 | 2026-12-09 01:00 |
+| epgshare | 107 | 11107 | 2026-12-05 23:00 |
+| openepg | 38 | 1842 | 2026-12-03 23:00 |
 
 | מפתח | שמות תצוגה | מקור | עד | ימים קדימה |
 |---|---|---|---|---|
-| baby | בייבי · Baby · yes 81 | cellcom | 2026-12-08 22:00 | 7 |
-| ch16 | ערוץ 16 · Channel 16 · yes 16 | yes | 2026-12-05 22:15 | 4 |
-| ch23 | ערוץ 23 רק ישראלי · 23 Only Israeli · yes 23 | cellcom | 2026-12-13 21:59 | 12 |
-| ch9 | ישראל פלוס · Israel Plus · ערוץ 9 · yes 9 | cellcom | 2026-12-11 22:40 | 10 |
-| daystar | DAYSTAR · yes 48 | cellcom | 2026-12-11 21:59 | 10 |
-| discovery | דיסקברי · Discovery Channel · Discovery · yes 42 | cellcom | 2026-12-11 21:59 | 10 |
-| disney | דיסני · Disney Channel · Disney · yes 89 | cellcom | 2026-12-08 22:06 | 7 |
-| disneyjunior | דיסני ג'וניור · Disney Junior · yes 84 | cellcom | 2026-12-08 22:10 | 7 |
-| echannel | ערוץ הבידור E · E! Entertainment | epgshare | 2026-12-04 21:25 | 3 |
-| ego | אגו · EGO · yes 117 | yes | 2026-12-07 22:00 | 6 |
-| eurosport1 | יורוספורט 1 · Eurosport 1 Israel · Eurosport 1 · yes 61 | cellcom | 2026-12-11 22:30 | 10 |
-| eurosport2 | יורוספורט 2 · Eurosport 2 Israel · Eurosport 2 · yes 62 | cellcom | 2026-12-12 21:59 | 11 |
-| foodchannel | ערוץ האוכל · Food Channel · yes 73 | yes | 2026-12-06 22:01 | 5 |
-| foody | FOODY · yes 212 | cellcom | 2026-12-06 21:59 | 5 |
-| ftv | ערוץ האופנה FTV · Fashion TV · ערוץ האופנה FTV שידור חי | epgshare | 2026-12-04 06:15 | 2 |
-| history | היסטוריה · History Channel · History · History SD · yes 44 · yes 45 | yes | 2026-12-06 22:04 | 5 |
-| hop | הופ · HOP · yes 82 | yes | 2026-12-08 01:00 | 6 |
-| hopchildhood | הופ ילדות · HOP Childhood · HOP! Childhood · yes 83 | yes | 2026-12-07 22:00 | 6 |
-| hotcinema1 | הוט סינמה 1 · HOT Cinema 1 · הוט סינמה 1.il | openepg | 2026-12-03 09:50 | 1 |
-| hotcinema2 | הוט סינמה 2 · HOT Cinema 2 · הוט סינמה 2.il | openepg | 2026-12-03 09:50 | 1 |
-| hotcinema3 | הוט סינמה 3 · HOT Cinema 3 · הוט סינמה 3.il | openepg | 2026-12-03 09:53 | 1 |
-| hotisraeli | הוט בידור ישראלי · HOT Israeli Entertainment | epgshare | 2026-12-04 21:40 | 3 |
-| i24ar | i24NEWS Arabic · i24 Arabic · yes 119 | cellcom | 2026-12-08 22:30 | 7 |
-| i24en | i24NEWS English · i24 English · yes 118 | cellcom | 2026-12-09 22:00 | 8 |
-| i24fr | i24NEWS French · i24 French | cellcom | 2026-12-17 18:00 | 16 |
-| i24he | i24 עברית · i24NEWS Hebrew · i24NEWS · עברית i24 · yes 15 | cellcom | 2026-12-06 21:59 | 5 |
-| junior | ג'וניור · Junior · yes 93 | cellcom | 2026-12-13 21:59 | 12 |
-| kan11 | כאן 11 · Kan 11 · ערוץ 11 · yes 11 · yes 311 · yes 511 | cellcom | 2026-12-11 21:59 | 10 |
-| kanedu | כאן חינוכית · Kan Educational · חינוכית · yes 80 | cellcom | 2026-12-17 18:12 | 16 |
-| keshet12 | קשת 12 · Keshet 12 · ערוץ 12 · קשת · yes 12 · yes 312 · yes 612 | cellcom | 2026-12-06 21:59 | 5 |
-| knesset | ערוץ הכנסת · Knesset · yes 99 | cellcom | 2026-12-06 21:59 | 5 |
-| luli | לולי · Luli · yes 95 | yes | 2026-12-07 22:01 | 6 |
-| makan | מכאן · Makan 33 · Makan · yes 33 | cellcom | 2026-12-06 21:59 | 5 |
-| mtv | אם טי וי · MTV · MTV (MTV Music) · yes 204 | yes | 2026-12-06 00:00 | 4 |
-| music24 | מוזיקה 24 · Music 24 · Channel 24 Music · מוסיקה 24 · yes 24 | cellcom | 2026-12-11 21:59 | 10 |
-| natgeo | נשיונל גיאוגרפיק · National Geographic · נשיונל ג'יאוגרפיק | cellcom | 2026-12-17 18:13 | 16 |
-| natgeowild | נשיונל גיאוגרפיק WILD · Nat Geo Wild · נשיונל ג'יאוגרפיק WILD | cellcom | 2026-12-08 22:13 | 7 |
-| nickelodeon | ניקלודיאון · Nickelodeon · yes 91 | yes | 2026-12-07 22:14 | 6 |
-| nickjunior | ניק ג'וניור · Nick Junior · yes 85 | yes | 2026-12-07 22:05 | 6 |
-| now14 | עכשיו 14 · Now 14 · ערוץ 14 · yes 14 | cellcom | 2026-12-08 22:10 | 7 |
-| one | ערוץ One · One · ONE 1 · yes 50 | cellcom | 2026-12-08 23:15 | 7 |
-| one2 | ערוץ One 2 · One 2 · yes 49 | cellcom | 2026-12-08 23:40 | 7 |
-| onedoco | One Doco · yes 502 | cellcom | 2026-12-13 21:59 | 12 |
-| oneedge | One Edge · yes 501 | yes | 2026-12-07 23:00 | 6 |
-| reshet13 | רשת 13 · Reshet 13 · ערוץ 13 · רשת · yes 13 · yes 313 | cellcom | 2026-12-06 21:59 | 5 |
-| sport1 | ספורט 1 · Sport 1 Israel · yes 51 | cellcom | 2026-12-05 21:59 | 4 |
-| sport2 | ספורט 2 · Sport 2 Israel · yes 52 | cellcom | 2026-12-05 21:59 | 4 |
-| sport3 | ספורט 3 · Sport 3 Israel · yes 53 | cellcom | 2026-12-05 21:59 | 4 |
-| sport4 | ספורט 4 · Sport 4 Israel · yes 54 | cellcom | 2026-12-05 21:59 | 4 |
-| sport5 | ספורט 5 · Sport 5 · yes 55 | cellcom | 2026-12-06 21:59 | 5 |
-| sport54k | ספורט 5 4K · Sport 5 4K · yes 560 | cellcom | 2026-12-06 21:59 | 5 |
-| sport5gold | ספורט 5 גולד · Sport 5 Gold · yes 57 | cellcom | 2026-12-17 20:25 | 16 |
-| sport5live | ספורט 5 לייב · Sport 5 Live · yes 58 | cellcom | 2026-12-06 21:59 | 5 |
-| sport5max | ספורט 5 מקס · Sport 5 MAX · yes 60 | cellcom | 2026-12-06 21:59 | 5 |
-| sport5plus | ספורט 5 פלוס · Sport 5 Plus · yes 56 | cellcom | 2026-12-06 21:59 | 5 |
-| sport5stars | ספורט 5 סטארס · Sport 5 Stars · yes 59 | cellcom | 2026-12-06 21:59 | 5 |
-| sport6 | ספורט 6 · Sport 6 Israel · yes 64 | cellcom | 2026-12-05 21:59 | 4 |
-| teennick | טין ניק · TeenNick · yes 94 | yes | 2026-12-07 22:18 | 6 |
-| travel | ערוץ הטיולים · Travel Channel · yes 72 | yes | 2026-12-07 22:42 | 6 |
-| viva | ערוץ ויוה · Viva · ערוץ ויוה שידור חי | epgshare | 2026-12-04 21:47 | 3 |
-| vivapremium | ויוה פרימיום · Viva Premium | epgshare | 2026-12-04 05:21 | 2 |
-| x. | Поехали! | cellcom | 2026-12-14 22:00 | 13 |
+| baby | בייבי · Baby · yes 81 | cellcom | 2026-12-09 22:00 | 7 |
+| ch16 | ערוץ 16 · Channel 16 · yes 16 | yes | 2026-12-05 22:15 | 3 |
+| ch23 | ערוץ 23 רק ישראלי · 23 Only Israeli · yes 23 | cellcom | 2026-12-13 21:59 | 11 |
+| ch9 | ישראל פלוס · Israel Plus · ערוץ 9 · yes 9 | cellcom | 2026-12-11 22:40 | 9 |
+| daystar | DAYSTAR · yes 48 | cellcom | 2026-12-11 21:59 | 9 |
+| discovery | דיסקברי · Discovery Channel · Discovery · yes 42 | cellcom | 2026-12-11 22:05 | 9 |
+| disney | דיסני · Disney Channel · Disney · yes 89 | cellcom | 2026-12-09 22:06 | 7 |
+| disneyjunior | דיסני ג'וניור · Disney Junior · yes 84 | cellcom | 2026-12-09 22:10 | 7 |
+| echannel | ערוץ הבידור E · E! Entertainment | epgshare | 2026-12-05 21:25 | 3 |
+| ego | אגו · EGO · yes 117 | yes | 2026-12-08 22:26 | 6 |
+| eurosport1 | יורוספורט 1 · Eurosport 1 Israel · Eurosport 1 · yes 61 | cellcom | 2026-12-11 22:30 | 9 |
+| eurosport2 | יורוספורט 2 · Eurosport 2 Israel · Eurosport 2 · yes 62 | cellcom | 2026-12-12 21:59 | 10 |
+| foodchannel | ערוץ האוכל · Food Channel · yes 73 | yes | 2026-12-06 22:01 | 4 |
+| foody | FOODY · yes 212 | cellcom | 2026-12-06 21:59 | 4 |
+| ftv | ערוץ האופנה FTV · Fashion TV · ערוץ האופנה FTV שידור חי | epgshare | 2026-12-05 06:15 | 2 |
+| history | היסטוריה · History Channel · History · History SD · yes 44 · yes 45 | yes | 2026-12-06 22:04 | 4 |
+| hop | הופ · HOP · yes 82 | yes | 2026-12-09 01:00 | 6 |
+| hopchildhood | הופ ילדות · HOP Childhood · HOP! Childhood · yes 83 | yes | 2026-12-08 22:00 | 6 |
+| hotcinema1 | הוט סינמה 1 · HOT Cinema 1 · הוט סינמה 1.il | openepg | 2026-12-03 21:55 | 1 |
+| hotcinema2 | הוט סינמה 2 · HOT Cinema 2 · הוט סינמה 2.il | openepg | 2026-12-03 21:28 | 1 |
+| hotcinema3 | הוט סינמה 3 · HOT Cinema 3 · הוט סינמה 3.il | openepg | 2026-12-03 22:10 | 1 |
+| hotisraeli | הוט בידור ישראלי · HOT Israeli Entertainment | epgshare | 2026-12-05 21:40 | 3 |
+| i24ar | i24NEWS Arabic · i24 Arabic · yes 119 | cellcom | 2026-12-09 22:30 | 7 |
+| i24en | i24NEWS English · i24 English · yes 118 | cellcom | 2026-12-09 22:00 | 7 |
+| i24fr | i24NEWS French · i24 French | cellcom | 2026-12-18 12:00 | 16 |
+| i24he | i24 עברית · i24NEWS Hebrew · i24NEWS · עברית i24 · yes 15 | cellcom | 2026-12-13 21:59 | 11 |
+| junior | ג'וניור · Junior · yes 93 | cellcom | 2026-12-13 21:59 | 11 |
+| kan11 | כאן 11 · Kan 11 · ערוץ 11 · yes 11 · yes 311 · yes 511 | cellcom | 2026-12-11 21:59 | 9 |
+| kanedu | כאן חינוכית · Kan Educational · חינוכית · yes 80 | cellcom | 2026-12-18 12:10 | 16 |
+| keshet12 | קשת 12 · Keshet 12 · ערוץ 12 · קשת · yes 12 · yes 312 · yes 612 | cellcom | 2026-12-13 21:59 | 11 |
+| knesset | ערוץ הכנסת · Knesset · yes 99 | cellcom | 2026-12-13 21:59 | 11 |
+| luli | לולי · Luli · yes 95 | yes | 2026-12-08 22:04 | 6 |
+| makan | מכאן · Makan 33 · Makan · yes 33 | cellcom | 2026-12-06 21:59 | 4 |
+| mtv | אם טי וי · MTV · MTV (MTV Music) · yes 204 | yes | 2026-12-06 00:00 | 3 |
+| music24 | מוזיקה 24 · Music 24 · Channel 24 Music · מוסיקה 24 · yes 24 | cellcom | 2026-12-11 21:59 | 9 |
+| natgeo | נשיונל גיאוגרפיק · National Geographic · נשיונל ג'יאוגרפיק | cellcom | 2026-12-18 21:59 | 16 |
+| natgeowild | נשיונל גיאוגרפיק WILD · Nat Geo Wild · נשיונל ג'יאוגרפיק WILD | cellcom | 2026-12-10 22:39 | 8 |
+| nickelodeon | ניקלודיאון · Nickelodeon · yes 91 | yes | 2026-12-08 22:08 | 6 |
+| nickjunior | ניק ג'וניור · Nick Junior · yes 85 | yes | 2026-12-08 22:04 | 6 |
+| now14 | עכשיו 14 · Now 14 · ערוץ 14 · yes 14 | cellcom | 2026-12-09 22:40 | 7 |
+| one | ערוץ One · One · ONE 1 · yes 50 | cellcom | 2026-12-09 22:20 | 7 |
+| one2 | ערוץ One 2 · One 2 · yes 49 | cellcom | 2026-12-10 00:00 | 7 |
+| onedoco | One Doco · yes 502 | cellcom | 2026-12-13 21:59 | 11 |
+| oneedge | One Edge · yes 501 | yes | 2026-12-08 22:38 | 6 |
+| reshet13 | רשת 13 · Reshet 13 · ערוץ 13 · רשת · yes 13 · yes 313 | cellcom | 2026-12-11 22:00 | 9 |
+| sport1 | ספורט 1 · Sport 1 Israel · yes 51 | cellcom | 2026-12-06 21:59 | 4 |
+| sport2 | ספורט 2 · Sport 2 Israel · yes 52 | cellcom | 2026-12-06 21:59 | 4 |
+| sport3 | ספורט 3 · Sport 3 Israel · yes 53 | cellcom | 2026-12-07 21:59 | 5 |
+| sport4 | ספורט 4 · Sport 4 Israel · yes 54 | cellcom | 2026-12-07 21:59 | 5 |
+| sport5 | ספורט 5 · Sport 5 · yes 55 | cellcom | 2026-12-10 21:59 | 8 |
+| sport54k | ספורט 5 4K · Sport 5 4K · yes 560 | cellcom | 2026-12-06 21:59 | 4 |
+| sport5gold | ספורט 5 גולד · Sport 5 Gold · yes 57 | cellcom | 2026-12-18 12:05 | 16 |
+| sport5live | ספורט 5 לייב · Sport 5 Live · yes 58 | cellcom | 2026-12-09 22:00 | 7 |
+| sport5max | ספורט 5 מקס · Sport 5 MAX · yes 60 | cellcom | 2026-12-06 21:59 | 4 |
+| sport5plus | ספורט 5 פלוס · Sport 5 Plus · yes 56 | cellcom | 2026-12-06 21:59 | 4 |
+| sport5stars | ספורט 5 סטארס · Sport 5 Stars · yes 59 | cellcom | 2026-12-06 21:59 | 4 |
+| sport6 | ספורט 6 · Sport 6 Israel · yes 64 | cellcom | 2026-12-06 21:59 | 4 |
+| teennick | טין ניק · TeenNick · yes 94 | yes | 2026-12-08 22:17 | 6 |
+| travel | ערוץ הטיולים · Travel Channel · yes 72 | yes | 2026-12-08 22:01 | 6 |
+| viva | ערוץ ויוה · Viva · ערוץ ויוה שידור חי | epgshare | 2026-12-05 21:47 | 3 |
+| vivapremium | ויוה פרימיום · Viva Premium | epgshare | 2026-12-05 05:47 | 2 |
+| x. | Поехали! | cellcom | 2026-12-14 22:00 | 12 |
 | x.+סלקוםactionmovies | +סלקום ACTION MOVIES | cellcom | 2026-12-10 13:50 | 8 |
 | x.+סלקוםcomedymovies | +סלקום COMEDY MOVIES | cellcom | 2026-12-10 15:21 | 8 |
-| x.+סלקוםdramamovies | +סלקום DRAMA MOVIES | cellcom | 2026-12-10 07:19 | 8 |
+| x.+סלקוםdramamovies | +סלקום DRAMA MOVIES | cellcom | 2026-12-10 07:19 | 7 |
 | x.+סלקוםfamilymovies | +סלקום FAMILY MOVIES | cellcom | 2026-12-10 15:32 | 8 |
-| x.1+1 | 1+1 · yes 196 | cellcom | 2026-12-07 21:59 | 6 |
-| x.102תלאביב | 102 תל-אביב | cellcom | 2026-12-06 22:00 | 5 |
-| x.24 | Россия 24 | cellcom | 2026-12-08 22:00 | 7 |
-| x.8tv | 8TV | cellcom | 2026-12-08 22:50 | 7 |
-| x.animalplanet | animal planet · yes 47 | cellcom | 2026-12-17 18:00 | 16 |
-| x.arte | ARTE · yes 133 | yes | 2026-12-06 22:20 | 5 |
-| x.beautyz | Beautyz · yes 76 | yes | 2026-12-05 22:22 | 4 |
-| x.bloomberg | Bloomberg · yes 106 | yes | 2026-12-06 22:00 | 5 |
-| x.bober | Бобёр - bober · yes 188 | cellcom | 2026-12-09 00:25 | 7 |
-| x.bollywoodmovies | Bollywood Movies · yes 114 | yes | 2026-12-06 23:40 | 5 |
-| x.bollywoodseries | Bollywood Series · yes 115 | yes | 2026-12-07 22:00 | 6 |
-| x.carousel | Carousel · yes 220 | yes | 2026-12-07 22:30 | 6 |
-| x.cgtn | CGTN · yes 108 | yes | 2026-12-07 22:00 | 6 |
-| x.cgtndoc | CGTN DOC · yes 124 | yes | 2026-12-07 22:00 | 6 |
-| x.channel1rus | Channel 1 Rus · yes 181 | yes | 2026-12-07 22:00 | 6 |
-| x.childhood | Childhood · yes 96 | yes | 2026-12-05 22:05 | 4 |
-| x.childhoodsongs | Childhood songs · yes 79 | yes | 2026-12-07 22:04 | 6 |
-| x.childrenchannel | Children channel (RGE) · yes 87 | yes | 2026-12-05 22:05 | 4 |
-| x.classica | Classica HD · yes 207 | yes | 2026-12-06 22:26 | 5 |
-| x.classiccomedies | Classic Comedies · yes 29 | yes | 2026-12-07 22:23 | 6 |
-| x.cnn | CNN · yes 102 | yes | 2026-12-07 22:00 | 6 |
-| x.ctc | CTC · yes 191 | yes | 2026-12-07 22:00 | 6 |
-| x.dailydrama | Daily Drama · yes 75 | yes | 2026-12-07 22:25 | 6 |
-| x.designchannel | Design Channel (DIY) · yes 66 | yes | 2026-12-07 22:09 | 6 |
-| x.domkino | Дом Кино - dom kino · yes 199 | cellcom | 2026-12-07 21:59 | 6 |
-| x.domkinopremium | Dom Kino Premium · yes 183 | cellcom | 2026-12-07 21:59 | 6 |
-| x.e | E! · yes 31 | cellcom | 2026-12-17 18:07 | 16 |
-| x.eco99fm | Eco99FM | cellcom | 2026-12-06 22:00 | 5 |
-| x.economics10 | Economics 10 · yes 10 | yes | 2026-12-05 22:00 | 4 |
-| x.eurostar | EUROSTAR · yes 146 | yes | 2026-12-05 22:00 | 4 |
-| x.fomo | FOMO | cellcom | 2026-12-06 21:59 | 5 |
-| x.foodnetwork | Food Network | cellcom | 2026-12-08 22:00 | 7 |
-| x.foxnews | Fox News · yes 105 | yes | 2026-12-06 22:00 | 5 |
-| x.france2 | France 2 (F2) · yes 132 | yes | 2026-12-06 22:45 | 5 |
-| x.france24 | FRANCE 24 · yes 104 | yes | 2026-12-07 22:00 | 6 |
-| x.france24fr | France 24 fr · yes 107 | yes | 2026-12-07 22:00 | 6 |
-| x.france3 | FRANCE3 · yes 131 | yes | 2026-12-06 23:10 | 5 |
-| x.friday | !FRIDAY | cellcom | 2026-12-09 00:40 | 7 |
-| x.gbnews | GBNews | cellcom | 2026-12-17 18:00 | 16 |
-| x.goodlife+ | GOOD LIFE+ | cellcom | 2026-12-06 21:59 | 5 |
-| x.greekmusic | Greek music (MAD World) · yes 210 | yes | 2026-12-06 22:00 | 5 |
-| x.halatv | HALA TV (Ben) · yes 141 | yes | 2026-12-07 22:00 | 6 |
-| x.healthchannel | Health Channel · yes 116 | yes | 2026-12-07 22:24 | 6 |
-| x.hidabroot | Hidabroot · yes 97 | yes | 2026-12-06 22:00 | 5 |
-| x.homeandfamily | Home and Family · yes 65 | yes | 2026-12-07 22:02 | 6 |
-| x.humorchannel | Humor Channel · yes 27 | yes | 2026-12-07 22:11 | 6 |
-| x.humorchannel2 | Humor Channel 2 · yes 28 | yes | 2026-12-06 22:01 | 5 |
-| x.idxtra | IDXTRA · yes 215 | yes | 2026-12-07 22:00 | 6 |
-| x.ietv | IETV · yes 140 | yes | 2026-12-06 23:00 | 5 |
-| x.iltv | ILTV | cellcom | 2026-12-08 22:00 | 7 |
-| x.indiandrama1 | Indian Drama 1 · yes 112 | yes | 2026-12-07 22:00 | 6 |
-| x.indiandrama2 | Indian Drama 2 · yes 113 | yes | 2026-12-07 22:15 | 6 |
-| x.israelidrama | Israeli Drama · yes 30 | yes | 2026-12-06 22:26 | 5 |
-| x.israelistage | Israeli Stage · yes 201 | yes | 2026-12-06 22:00 | 5 |
-| x.jimjam | JimJam · yes 148 | yes | 2026-12-07 22:03 | 6 |
-| x.jimjamrus | JimJam RUS · yes 223 | yes | 2026-12-07 22:03 | 6 |
-| x.kehilaty | Kehilaty (98) · yes 98 | yes | 2026-12-07 22:00 | 6 |
-| x.kidsstarschannel | Kids Stars Channel · yes 86 | yes | 2026-12-05 22:18 | 4 |
-| x.lifestyle | LifeStyle · yes 74 | yes | 2026-12-07 22:41 | 6 |
-| x.lovechannel | Love Channel · yes 68 | yes | 2026-12-07 22:01 | 6 |
-| x.lubimoyakino | LUBIMOYA KINO | cellcom | 2026-12-14 21:59 | 13 |
-| x.mediaset | Mediaset · yes 129 | yes | 2026-12-06 22:11 | 5 |
-| x.mediterraneanchannel | Mediterranean Channel · yes 25 | yes | 2026-12-06 22:41 | 5 |
-| x.mediterraneanchannel2 | Mediterranean Channel 2 · yes 38 | yes | 2026-12-07 22:03 | 6 |
-| x.mediterraneanmovies1 | Mediterranean movies 1 · yes 111 | yes | 2026-12-06 23:46 | 5 |
-| x.mediterraneanmovies2 | Mediterranean movies 2 · yes 109 | yes | 2026-12-06 23:34 | 5 |
-| x.mediterraneanplus | Mediterranean Plus · yes 32 | yes | 2026-12-06 22:27 | 5 |
-| x.metv | METV · yes 126 | yes | 2026-12-07 22:00 | 6 |
-| x.mezzo | MEZZO · yes 208 | yes | 2026-12-06 23:00 | 5 |
-| x.mezzolive | MEZZO Live · yes 209 | yes | 2026-12-06 23:00 | 5 |
-| x.motorvision | Motorvision · yes 63 | yes | 2026-12-06 22:00 | 5 |
-| x.mtv00s | MTV 00s (VH1) · yes 202 | yes | 2026-12-05 22:00 | 4 |
-| x.mtvhits | MTV HITS · yes 206 | yes | 2026-12-05 22:00 | 4 |
-| x.mtvseries | MTV SERIES · yes 203 | yes | 2026-12-06 22:30 | 5 |
-| x.musicboxmuzon | Music Box Muzon (Rus MusicBox) · yes 213 | yes | 2026-12-07 00:00 | 5 |
-| x.musicil | Music IL · yes 200 | yes | 2026-12-06 22:30 | 5 |
-| x.muzon | MUZON | cellcom | 2026-12-09 00:00 | 7 |
-| x.nashekino | NASHE KINO · yes 184 | yes | 2026-12-06 23:15 | 5 |
-| x.nationalg | National G. HD IP Only · yes 41 | yes | 2026-12-07 22:28 | 6 |
-| x.nationalgwild | National G. Wild HD · yes 43 | yes | 2026-12-06 22:14 | 5 |
-| x.newsmax | NEWSMAX · yes 101 | cellcom | 2026-12-08 22:00 | 7 |
-| x.ntvmir | NTV MIR · yes 192 | cellcom | 2026-12-14 21:59 | 13 |
-| x.o | !O | cellcom | 2026-12-14 21:59 | 13 |
-| x.perviikanal | Первый канал - pervii kanal | cellcom | 2026-12-14 22:00 | 13 |
-| x.popupx | Pop up X · yes 222 | yes | 2026-12-07 22:00 | 6 |
-| x.protv | PROTV · yes 127 | yes | 2026-12-07 22:00 | 6 |
-| x.raz3 | RAZ 3 (Kvartal) · yes 197 | yes | 2026-12-07 23:00 | 6 |
-| x.realitychannel | Reality Channel (Reshet) · yes 70 | yes | 2026-12-07 22:10 | 6 |
-| x.rentv | REN TV · yes 185 | yes | 2026-12-06 22:10 | 5 |
-| x.rtl | RTL · yes 120 | yes | 2026-12-07 01:00 | 5 |
-| x.rtm | RTM · yes 147 | yes | 2026-12-05 22:00 | 4 |
-| x.rtr | РТР-Планета - RTR · yes 182 | cellcom | 2026-12-07 21:59 | 6 |
-| x.rtvi | RTVi | cellcom | 2026-12-14 22:30 | 13 |
-| x.sat1 | SAT 1 · yes 122 | yes | 2026-12-06 23:45 | 5 |
-| x.shansontv | SHANSON.TV · yes 198 | cellcom | 2026-12-08 21:59 | 7 |
-| x.skynews | Sky News · yes 103 | yes | 2026-12-07 22:00 | 6 |
-| x.spanishdrama1 | Spanish Drama 1 · yes 39 | yes | 2026-12-07 22:31 | 6 |
-| x.spanishdrama2 | Spanish Drama 2 · yes 40 | yes | 2026-12-07 22:17 | 6 |
-| x.sportedge | SPORT EDGE | cellcom | 2026-12-13 21:59 | 12 |
-| x.stylechannel | Style Channel (Fashion IL) · yes 69 | yes | 2026-12-06 22:10 | 5 |
-| x.telecafe | TELECAFE · yes 187 | yes | 2026-12-07 22:40 | 6 |
-| x.tht | THT | cellcom | 2026-12-08 22:00 | 7 |
-| x.tlc | TLC · yes 205 | yes | 2026-12-07 22:30 | 6 |
-| x.travel+ | TRAVEL+ | cellcom | 2026-12-13 21:59 | 12 |
-| x.turkishdrama | Turkish Drama · yes 17 | yes | 2026-12-07 22:14 | 6 |
-| x.turkishdrama2 | Turkish Drama 2 · yes 21 | yes | 2026-12-07 22:01 | 6 |
-| x.turkishdrama3 | Turkish Drama 3 · yes 22 | yes | 2026-12-07 22:14 | 6 |
-| x.tvci | TVCI · yes 195 | cellcom | 2026-12-08 22:10 | 7 |
-| x.tve | TVE · yes 125 | yes | 2026-12-06 23:07 | 5 |
-| x.tvgameshows | TV Game Shows · yes 71 | yes | 2026-12-07 22:14 | 6 |
-| x.vacationchannel | Vacation Channel · yes 67 | yes | 2026-12-06 22:23 | 5 |
-| x.vivaistanbul | Viva Istanbul (Viva Plus) · yes 36 | yes | 2026-12-06 22:14 | 5 |
-| x.vivalovestory | Viva Love Story (Viva Premium) · yes 34 | yes | 2026-12-06 22:32 | 5 |
-| x.vivatelenovelas | Viva Telenovelas (Viva) · yes 35 | yes | 2026-12-07 22:44 | 6 |
-| x.vivavintage | Viva Vintage · yes 37 | yes | 2026-12-07 22:29 | 6 |
-| x.vox | VOX · yes 121 | yes | 2026-12-06 22:35 | 5 |
-| x.vremya | VREMYA · yes 186 | yes | 2026-12-07 00:20 | 5 |
-| x.wiz | WiZ · yes 92 | yes | 2026-12-05 21:00 | 4 |
-| x.worldaction1 | World Action 1 · yes 46 | yes | 2026-12-06 22:13 | 5 |
-| x.worldaction2 | World Action 2 · yes 110 | yes | 2026-12-07 22:43 | 6 |
-| x.yes+cinema | yes+ cinema · yes 5 | yes | 2026-12-07 23:44 | 6 |
-| x.yes+dark | yes+ Dark · yes 7 | yes | 2026-12-07 22:10 | 6 |
-| x.yes+diamonds | yes+ diamonds · yes 6 | yes | 2026-12-07 23:26 | 6 |
-| x.yes+love | yes+ Love | yes | 2026-12-07 22:45 | 6 |
-| x.zeetv | ZEETV · yes 128 | yes | 2026-12-07 22:00 | 6 |
-| x.zoom | ZOOM · yes 90 | cellcom | 2026-12-13 21:59 | 12 |
-| x.zoomtoon | ZOOM Toon · yes 88 | cellcom | 2026-12-13 21:59 | 12 |
-| x.בית+ | בית + | cellcom | 2026-12-14 21:59 | 13 |
-| x.גלגלצ | גלגל"צ | cellcom | 2026-12-06 22:00 | 5 |
-| x.גלצ | גל"צ | cellcom | 2026-12-06 22:00 | 5 |
-| x.ויוהאיסטנבול | ויוה איסטנבול | cellcom | 2026-12-11 21:59 | 10 |
-| x.ויוהוינטג | ויוה וינטג' | cellcom | 2026-12-11 21:59 | 10 |
-| x.ויוהטלנובלות | ויוה טלנובלות | cellcom | 2026-12-17 18:35 | 16 |
-| x.ויוהסיפוראהבה | ויוה סיפור אהבה | cellcom | 2026-12-08 22:33 | 7 |
-| x.ילדותי | ילדותי | cellcom | 2026-12-06 21:59 | 5 |
-| x.יםתיכוני | ים תיכוני | cellcom | 2026-12-13 21:59 | 12 |
-| x.יםתיכוני+ | ים תיכוני + | cellcom | 2026-12-13 21:59 | 12 |
-| x.יםתיכוני2 | ים תיכוני 2 | cellcom | 2026-12-13 21:59 | 12 |
-| x.כאן88 | כאן 88 | cellcom | 2026-12-06 22:00 | 5 |
-| x.כאןב | כאן ב' | cellcom | 2026-12-06 22:00 | 5 |
-| x.כאןג | כאן ג' | cellcom | 2026-12-06 22:00 | 5 |
-| x.כאןמורשת | כאן מורשת | cellcom | 2026-12-06 22:00 | 5 |
-| x.כאןקולהמוסיקה | כאן קול המוסיקה | cellcom | 2026-12-06 22:00 | 5 |
-| x.כאןרקע | כאן רקע | cellcom | 2026-12-06 22:00 | 5 |
-| x.כאןתרבות | כאן תרבות | cellcom | 2026-12-06 22:00 | 5 |
-| x.כחוליוון | כחול יוון | cellcom | 2026-12-07 01:00 | 5 |
-| x.לוגי | לוגי | cellcom | 2026-12-08 22:15 | 7 |
-| x.מוזיקהil | מוזיקה il | cellcom | 2026-12-17 19:00 | 16 |
+| x.1+1 | 1+1 · yes 196 | cellcom | 2026-12-13 22:00 | 11 |
+| x.102תלאביב | 102 תל-אביב | cellcom | 2026-12-06 22:00 | 4 |
+| x.24 | Россия 24 | cellcom | 2026-12-09 22:00 | 7 |
+| x.8tv | 8TV | cellcom | 2026-12-09 22:50 | 7 |
+| x.animalplanet | animal planet · yes 47 | cellcom | 2026-12-18 12:05 | 16 |
+| x.arte | ARTE · yes 133 | yes | 2026-12-06 22:20 | 4 |
+| x.beautyz | Beautyz · yes 76 | yes | 2026-12-05 22:22 | 3 |
+| x.bloomberg | Bloomberg · yes 106 | yes | 2026-12-06 22:00 | 4 |
+| x.bober | Бобёр - bober · yes 188 | cellcom | 2026-12-10 00:15 | 7 |
+| x.bollywoodmovies | Bollywood Movies · yes 114 | yes | 2026-12-06 23:40 | 4 |
+| x.bollywoodseries | Bollywood Series · yes 115 | yes | 2026-12-08 22:00 | 6 |
+| x.carousel | Carousel · yes 220 | yes | 2026-12-07 22:30 | 5 |
+| x.cgtn | CGTN · yes 108 | yes | 2026-12-08 22:00 | 6 |
+| x.cgtndoc | CGTN DOC · yes 124 | yes | 2026-12-08 22:00 | 6 |
+| x.channel1rus | Channel 1 Rus · yes 181 | yes | 2026-12-08 22:25 | 6 |
+| x.childhood | Childhood · yes 96 | yes | 2026-12-05 22:05 | 3 |
+| x.childhoodsongs | Childhood songs · yes 79 | yes | 2026-12-08 22:00 | 6 |
+| x.childrenchannel | Children channel (RGE) · yes 87 | yes | 2026-12-05 22:05 | 3 |
+| x.classica | Classica HD · yes 207 | yes | 2026-12-06 22:26 | 4 |
+| x.classiccomedies | Classic Comedies · yes 29 | yes | 2026-12-08 22:23 | 6 |
+| x.cnn | CNN · yes 102 | yes | 2026-12-08 22:00 | 6 |
+| x.ctc | CTC · yes 191 | yes | 2026-12-07 22:00 | 5 |
+| x.dailydrama | Daily Drama · yes 75 | yes | 2026-12-08 22:25 | 6 |
+| x.designchannel | Design Channel (DIY) · yes 66 | yes | 2026-12-08 22:28 | 6 |
+| x.domkino | Дом Кино - dom kino · yes 199 | cellcom | 2026-12-09 22:10 | 7 |
+| x.domkinopremium | Dom Kino Premium · yes 183 | cellcom | 2026-12-07 21:59 | 5 |
+| x.e | E! · yes 31 | cellcom | 2026-12-18 12:18 | 16 |
+| x.eco99fm | Eco99FM | cellcom | 2026-12-06 22:00 | 4 |
+| x.economics10 | Economics 10 · yes 10 | yes | 2026-12-05 22:00 | 3 |
+| x.eurostar | EUROSTAR · yes 146 | yes | 2026-12-05 22:00 | 3 |
+| x.fomo | FOMO | cellcom | 2026-12-06 21:59 | 4 |
+| x.foodnetwork | Food Network | cellcom | 2026-12-09 22:00 | 7 |
+| x.foxnews | Fox News · yes 105 | yes | 2026-12-06 22:00 | 4 |
+| x.france2 | France 2 (F2) · yes 132 | yes | 2026-12-06 22:45 | 4 |
+| x.france24 | FRANCE 24 · yes 104 | yes | 2026-12-08 22:00 | 6 |
+| x.france24fr | France 24 fr · yes 107 | yes | 2026-12-08 22:00 | 6 |
+| x.france3 | FRANCE3 · yes 131 | yes | 2026-12-06 23:10 | 4 |
+| x.friday | !FRIDAY | cellcom | 2026-12-09 23:50 | 7 |
+| x.gbnews | GBNews | cellcom | 2026-12-18 12:00 | 16 |
+| x.goodlife+ | GOOD LIFE+ | cellcom | 2026-12-13 21:59 | 11 |
+| x.greekmusic | Greek music (MAD World) · yes 210 | yes | 2026-12-06 22:00 | 4 |
+| x.gtv | GTV · yes 123 | yes | 2026-12-06 18:00 | 4 |
+| x.healthchannel | Health Channel · yes 116 | yes | 2026-12-08 22:13 | 6 |
+| x.hidabroot | Hidabroot · yes 97 | yes | 2026-12-06 22:00 | 4 |
+| x.homeandfamily | Home and Family · yes 65 | yes | 2026-12-08 22:44 | 6 |
+| x.humorchannel | Humor Channel · yes 27 | yes | 2026-12-08 22:09 | 6 |
+| x.humorchannel2 | Humor Channel 2 · yes 28 | yes | 2026-12-06 22:01 | 4 |
+| x.idxtra | IDXTRA · yes 215 | yes | 2026-12-08 22:00 | 6 |
+| x.ietv | IETV · yes 140 | yes | 2026-12-06 23:00 | 4 |
+| x.iltv | ILTV | cellcom | 2026-12-09 22:00 | 7 |
+| x.indiandrama1 | Indian Drama 1 · yes 112 | yes | 2026-12-08 22:38 | 6 |
+| x.indiandrama2 | Indian Drama 2 · yes 113 | yes | 2026-12-08 22:04 | 6 |
+| x.israelidrama | Israeli Drama · yes 30 | yes | 2026-12-06 22:26 | 4 |
+| x.israelistage | Israeli Stage · yes 201 | yes | 2026-12-06 22:00 | 4 |
+| x.jimjam | JimJam · yes 148 | yes | 2026-12-08 22:03 | 6 |
+| x.jimjamrus | JimJam RUS · yes 223 | yes | 2026-12-08 22:03 | 6 |
+| x.kehilaty | Kehilaty (98) · yes 98 | yes | 2026-12-08 22:00 | 6 |
+| x.kidsstarschannel | Kids Stars Channel · yes 86 | yes | 2026-12-05 22:18 | 3 |
+| x.lifestyle | LifeStyle · yes 74 | yes | 2026-12-08 22:40 | 6 |
+| x.lovechannel | Love Channel · yes 68 | yes | 2026-12-08 23:01 | 6 |
+| x.lubimoyakino | LUBIMOYA KINO | cellcom | 2026-12-14 21:59 | 12 |
+| x.mediaset | Mediaset · yes 129 | yes | 2026-12-06 22:11 | 4 |
+| x.mediterraneanchannel | Mediterranean Channel · yes 25 | yes | 2026-12-06 22:41 | 4 |
+| x.mediterraneanchannel2 | Mediterranean Channel 2 · yes 38 | yes | 2026-12-08 22:11 | 6 |
+| x.mediterraneanmovies1 | Mediterranean movies 1 · yes 111 | yes | 2026-12-06 23:46 | 4 |
+| x.mediterraneanmovies2 | Mediterranean movies 2 · yes 109 | yes | 2026-12-06 23:34 | 4 |
+| x.mediterraneanplus | Mediterranean Plus · yes 32 | yes | 2026-12-06 22:27 | 4 |
+| x.metv | METV · yes 126 | yes | 2026-12-08 22:00 | 6 |
+| x.mezzo | MEZZO · yes 208 | yes | 2026-12-06 23:00 | 4 |
+| x.mezzolive | MEZZO Live · yes 209 | yes | 2026-12-06 23:00 | 4 |
+| x.motorvision | Motorvision · yes 63 | yes | 2026-12-06 22:00 | 4 |
+| x.mtv00s | MTV 00s (VH1) · yes 202 | yes | 2026-12-05 22:00 | 3 |
+| x.mtvhits | MTV HITS · yes 206 | yes | 2026-12-05 22:00 | 3 |
+| x.mtvseries | MTV SERIES · yes 203 | yes | 2026-12-06 22:30 | 4 |
+| x.musicboxmuzon | Music Box Muzon (Rus MusicBox) · yes 213 | yes | 2026-12-07 00:00 | 4 |
+| x.musicil | Music IL · yes 200 | yes | 2026-12-06 22:30 | 4 |
+| x.muzon | MUZON | cellcom | 2026-12-10 00:00 | 7 |
+| x.nashekino | NASHE KINO · yes 184 | yes | 2026-12-06 23:15 | 4 |
+| x.nationalg | National G. HD IP Only · yes 41 | yes | 2026-12-08 22:05 | 6 |
+| x.nationalgwild | National G. Wild HD · yes 43 | yes | 2026-12-06 22:14 | 4 |
+| x.newsmax | NEWSMAX · yes 101 | cellcom | 2026-12-09 22:00 | 7 |
+| x.ntvmir | NTV MIR · yes 192 | cellcom | 2026-12-14 21:59 | 12 |
+| x.o | !O | cellcom | 2026-12-14 21:59 | 12 |
+| x.perviikanal | Первый канал - pervii kanal | cellcom | 2026-12-14 22:00 | 12 |
+| x.popupx | Pop up X · yes 222 | yes | 2026-12-08 22:00 | 6 |
+| x.protv | PROTV · yes 127 | yes | 2026-12-08 22:00 | 6 |
+| x.raz3 | RAZ 3 (Kvartal) · yes 197 | yes | 2026-12-07 23:00 | 5 |
+| x.realitychannel | Reality Channel (Reshet) · yes 70 | yes | 2026-12-08 22:00 | 6 |
+| x.rentv | REN TV · yes 185 | yes | 2026-12-06 22:10 | 4 |
+| x.rtl | RTL · yes 120 | yes | 2026-12-07 01:00 | 4 |
+| x.rtm | RTM · yes 147 | yes | 2026-12-05 22:00 | 3 |
+| x.rtr | РТР-Планета - RTR · yes 182 | cellcom | 2026-12-14 21:59 | 12 |
+| x.rtvi | RTVi | cellcom | 2026-12-14 22:30 | 12 |
+| x.sat1 | SAT 1 · yes 122 | yes | 2026-12-06 23:45 | 4 |
+| x.shansontv | SHANSON.TV · yes 198 | cellcom | 2026-12-08 21:59 | 6 |
+| x.skynews | Sky News · yes 103 | yes | 2026-12-08 22:00 | 6 |
+| x.spanishdrama1 | Spanish Drama 1 · yes 39 | yes | 2026-12-08 22:34 | 6 |
+| x.spanishdrama2 | Spanish Drama 2 · yes 40 | yes | 2026-12-08 22:39 | 6 |
+| x.sportedge | SPORT EDGE | cellcom | 2026-12-13 21:59 | 11 |
+| x.stylechannel | Style Channel (Fashion IL) · yes 69 | yes | 2026-12-06 22:10 | 4 |
+| x.telecafe | TELECAFE · yes 187 | yes | 2026-12-07 22:40 | 5 |
+| x.tht | THT | cellcom | 2026-12-09 22:00 | 7 |
+| x.tlc | TLC · yes 205 | yes | 2026-12-08 22:30 | 6 |
+| x.travel+ | TRAVEL+ | cellcom | 2026-12-13 21:59 | 11 |
+| x.turkishdrama | Turkish Drama · yes 17 | yes | 2026-12-08 22:14 | 6 |
+| x.turkishdrama2 | Turkish Drama 2 · yes 21 | yes | 2026-12-08 22:26 | 6 |
+| x.turkishdrama3 | Turkish Drama 3 · yes 22 | yes | 2026-12-08 22:12 | 6 |
+| x.tvci | TVCI · yes 195 | cellcom | 2026-12-09 22:10 | 7 |
+| x.tve | TVE · yes 125 | yes | 2026-12-06 23:07 | 4 |
+| x.tvgameshows | TV Game Shows · yes 71 | yes | 2026-12-08 22:19 | 6 |
+| x.vacationchannel | Vacation Channel · yes 67 | yes | 2026-12-06 22:23 | 4 |
+| x.vivaistanbul | Viva Istanbul (Viva Plus) · yes 36 | yes | 2026-12-08 22:09 | 6 |
+| x.vivalovestory | Viva Love Story (Viva Premium) · yes 34 | yes | 2026-12-08 22:33 | 6 |
+| x.vivatelenovelas | Viva Telenovelas (Viva) · yes 35 | yes | 2026-12-08 22:39 | 6 |
+| x.vivavintage | Viva Vintage · yes 37 | yes | 2026-12-08 22:19 | 6 |
+| x.vox | VOX · yes 121 | yes | 2026-12-06 22:35 | 4 |
+| x.vremya | VREMYA · yes 186 | yes | 2026-12-08 22:05 | 6 |
+| x.wiz | WiZ · yes 92 | yes | 2026-12-05 21:00 | 3 |
+| x.worldaction1 | World Action 1 · yes 46 | yes | 2026-12-06 22:13 | 4 |
+| x.worldaction2 | World Action 2 · yes 110 | yes | 2026-12-08 22:39 | 6 |
+| x.yes+cinema | yes+ cinema · yes 5 | yes | 2026-12-08 23:18 | 6 |
+| x.yes+dark | yes+ Dark · yes 7 | yes | 2026-12-08 23:19 | 6 |
+| x.yes+diamonds | yes+ diamonds · yes 6 | yes | 2026-12-08 23:10 | 6 |
+| x.yes+love | yes+ Love | yes | 2026-12-08 22:56 | 6 |
+| x.zeetv | ZEETV · yes 128 | yes | 2026-12-08 22:00 | 6 |
+| x.zoom | ZOOM · yes 90 | cellcom | 2026-12-13 21:59 | 11 |
+| x.zoomtoon | ZOOM Toon · yes 88 | cellcom | 2026-12-13 21:59 | 11 |
+| x.בית+ | בית + | cellcom | 2026-12-14 21:59 | 12 |
+| x.גלגלצ | גלגל"צ | cellcom | 2026-12-06 22:00 | 4 |
+| x.גלצ | גל"צ | cellcom | 2026-12-06 22:00 | 4 |
+| x.ויוהאיסטנבול | ויוה איסטנבול | cellcom | 2026-12-18 21:59 | 16 |
+| x.ויוהוינטג | ויוה וינטג' | cellcom | 2026-12-11 21:59 | 9 |
+| x.ויוהטלנובלות | ויוה טלנובלות | cellcom | 2026-12-18 21:59 | 16 |
+| x.ויוהסיפוראהבה | ויוה סיפור אהבה | cellcom | 2026-12-19 21:59 | 17 |
+| x.ילדותי | ילדותי | cellcom | 2026-12-13 21:59 | 11 |
+| x.יםתיכוני | ים תיכוני | cellcom | 2026-12-13 21:59 | 11 |
+| x.יםתיכוני+ | ים תיכוני + | cellcom | 2026-12-13 21:59 | 11 |
+| x.יםתיכוני2 | ים תיכוני 2 | cellcom | 2026-12-13 21:59 | 11 |
+| x.כאן88 | כאן 88 | cellcom | 2026-12-06 22:00 | 4 |
+| x.כאןב | כאן ב' | cellcom | 2026-12-06 22:00 | 4 |
+| x.כאןג | כאן ג' | cellcom | 2026-12-06 22:00 | 4 |
+| x.כאןמורשת | כאן מורשת | cellcom | 2026-12-06 22:00 | 4 |
+| x.כאןקולהמוסיקה | כאן קול המוסיקה | cellcom | 2026-12-06 22:00 | 4 |
+| x.כאןרקע | כאן רקע | cellcom | 2026-12-06 22:00 | 4 |
+| x.כאןתרבות | כאן תרבות | cellcom | 2026-12-06 22:00 | 4 |
+| x.כחוליוון | כחול יוון | cellcom | 2026-12-07 01:00 | 4 |
+| x.לוגי | לוגי | cellcom | 2026-12-09 22:15 | 7 |
+| x.מוזיקהil | מוזיקה il | cellcom | 2026-12-18 12:30 | 16 |
 | x.סלקום+דוקו | סלקום+ דוקו | cellcom | 2026-12-11 15:29 | 9 |
 | x.סלקום+סדרות | סלקום+ סדרות | cellcom | 2026-12-11 13:08 | 9 |
-| x.סלקום+קידס | סלקום+ קידס | cellcom | 2026-12-10 11:25 | 8 |
+| x.סלקום+קידס | סלקום+ קידס | cellcom | 2026-12-10 11:25 | 7 |
 | x.סלקוםactionmovies | סלקום ACTION MOVIES | cellcom | 2026-12-10 13:50 | 8 |
 | x.סלקוםcomedymovies | סלקום COMEDY MOVIES | cellcom | 2026-12-10 15:21 | 8 |
-| x.סלקוםdramamovies | סלקום DRAMA MOVIES | cellcom | 2026-12-10 07:19 | 8 |
+| x.סלקוםdramamovies | סלקום DRAMA MOVIES | cellcom | 2026-12-10 07:19 | 7 |
 | x.סלקוםfamilymovies | סלקום FAMILY MOVIES | cellcom | 2026-12-10 15:32 | 8 |
 | x.סלקוםדוקו | סלקום דוקו | cellcom | 2026-12-11 15:29 | 9 |
 | x.סלקוםסדרות | סלקום סדרות | cellcom | 2026-12-11 13:08 | 9 |
-| x.סלקוםקידס | סלקום קידס | cellcom | 2026-12-10 11:25 | 8 |
-| x.עושיםחדשות16 | עושים חדשות 16 | cellcom | 2026-12-06 21:59 | 5 |
-| x.ערוץ3 | ערוץ 3 שידור חי | epgshare | 2026-12-04 21:15 | 3 |
-| x.ערוץ8 | ערוץ 8 שידור חי | epgshare | 2026-12-04 21:40 | 3 |
-| x.ערוץדוקופשע | ערוץ דוקו פשע | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהאהבה | ערוץ האהבה | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהאקשןהעולמי1 | ערוץ האקשן העולמי 1 | cellcom | 2026-12-13 22:26 | 12 |
-| x.ערוץהאקשןהעולמי2 | ערוץ האקשן העולמי 2 | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהדרמותההודיות1 | ערוץ הדרמות ההודיות 1 | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהדרמותההודיות2 | ערוץ הדרמות ההודיות 2 | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהדרמותהטורקיות+ | ערוץ הדרמות הטורקיות + | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהדרמותהטורקיות2 | ערוץ הדרמות הטורקיות 2 | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהדרמותהטורקיות3 | ערוץ הדרמות הטורקיות 3 | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהדרמותהיומיות | ערוץ הדרמות היומיות | cellcom | 2026-12-17 18:15 | 16 |
-| x.ערוץהדרמותהישראליות | ערוץ הדרמות הישראליות | cellcom | 2026-12-08 22:28 | 7 |
-| x.ערוץהדרמותהספרדיות1 | ערוץ הדרמות הספרדיות 1 | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהדרמותהספרדיות2 | ערוץ הדרמות הספרדיות  2 | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץההומור | ערוץ ההומור | cellcom | 2026-12-12 21:59 | 11 |
-| x.ערוץההומור2 | ערוץ ההומור 2 | cellcom | 2026-12-11 22:09 | 10 |
-| x.ערוץההיסטוריה | ערוץ ההיסטוריה | cellcom | 2026-12-14 21:59 | 13 |
-| x.ערוץהידברות | ערוץ הידברות | cellcom | 2026-12-07 21:59 | 6 |
-| x.ערוץהילדים | ערוץ הילדים | cellcom | 2026-12-06 21:59 | 5 |
-| x.ערוץהכוכבים | ערוץ הכוכבים | cellcom | 2026-12-06 21:59 | 5 |
-| x.ערוץהכלכלה | ערוץ הכלכלה | cellcom | 2026-12-06 21:59 | 5 |
-| x.ערוץהמוסיקההיוונית | ערוץ המוסיקה היוונית | cellcom | 2026-12-08 22:00 | 7 |
-| x.ערוץהנופש | ערוץ הנופש | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהסרטיםהיםתיכוני1 | ערוץ הסרטים הים תיכוני 1 | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהסרטיםהיםתיכוני2 | ערוץ הסרטים הים תיכוני 2 | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהקולנועהישראלי | ערוץ הקולנוע הישראלי | cellcom | 2026-12-06 21:59 | 5 |
-| x.ערוץהקומדיותהקלאסיות | ערוץ הקומדיות הקלאסיות | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהקריוקי | ערוץ הקריוקי | cellcom | 2026-12-08 22:00 | 7 |
-| x.ערוץהריאליטי | ערוץ הריאליטי | cellcom | 2026-12-13 21:59 | 12 |
-| x.ערוץהשעשועונים | ערוץ השעשועונים | cellcom | 2026-12-13 21:59 | 12 |
-| x.שיריילדותי | שירי ילדותי | cellcom | 2026-12-13 21:59 | 12 |
-| yesdocu | yes דוקו · yes Docu · yes Docu HD · yes 8 | yes | 2026-12-07 22:13 | 6 |
-| yesisraelicinema | yes קולנוע ישראלי · yes Israeli Cinema · yes Israeli Cinema HD IP only · yes 4 | yes | 2026-12-06 05:09 | 4 |
-| yesmoviesaction | yes סרטים אקשן · yes Movies Action · yes 2 | yes | 2026-12-07 23:02 | 6 |
-| yesmoviescomedy | yes סרטים קומדיה · yes Movies Comedy · yes 3 | yes | 2026-12-07 22:59 | 6 |
-| yesmoviesdrama | yes סרטים דרמה · yes Movies Drama · yes 1 | yes | 2026-12-07 22:45 | 6 |
-| yesmovieskids | yes סרטים ילדים · yes Movies Kids · yes 77 | yes | 2026-12-07 22:12 | 6 |
-| yestvaction | yes TV אקשן · yes TV Action · yes 19 | yes | 2026-12-07 21:31 | 6 |
-| yestvcomedy | yes TV קומדיה · yes TV Comedy · yes 20 | yes | 2026-12-07 22:03 | 6 |
-| yestvdrama | yes TV דרמה · yes TV Drama · yes 18 | yes | 2026-12-07 22:13 | 6 |
-| yoyo | יויו · Yoyo · yes 78 | cellcom | 2026-12-08 21:59 | 7 |
+| x.סלקוםקידס | סלקום קידס | cellcom | 2026-12-10 11:25 | 7 |
+| x.עושיםחדשות16 | עושים חדשות 16 | cellcom | 2026-12-06 21:59 | 4 |
+| x.ערוץ3 | ערוץ 3 שידור חי | epgshare | 2026-12-05 21:15 | 3 |
+| x.ערוץ8 | ערוץ 8 שידור חי | epgshare | 2026-12-05 21:40 | 3 |
+| x.ערוץדוקופשע | ערוץ דוקו פשע | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהאהבה | ערוץ האהבה | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהאקשןהעולמי1 | ערוץ האקשן העולמי 1 | cellcom | 2026-12-13 22:26 | 11 |
+| x.ערוץהאקשןהעולמי2 | ערוץ האקשן העולמי 2 | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהדרמותההודיות1 | ערוץ הדרמות ההודיות 1 | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהדרמותההודיות2 | ערוץ הדרמות ההודיות 2 | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהדרמותהטורקיות+ | ערוץ הדרמות הטורקיות + | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהדרמותהטורקיות2 | ערוץ הדרמות הטורקיות 2 | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהדרמותהטורקיות3 | ערוץ הדרמות הטורקיות 3 | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהדרמותהיומיות | ערוץ הדרמות היומיות | cellcom | 2026-12-18 12:19 | 16 |
+| x.ערוץהדרמותהישראליות | ערוץ הדרמות הישראליות | cellcom | 2026-12-09 22:00 | 7 |
+| x.ערוץהדרמותהספרדיות1 | ערוץ הדרמות הספרדיות 1 | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהדרמותהספרדיות2 | ערוץ הדרמות הספרדיות  2 | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץההומור | ערוץ ההומור | cellcom | 2026-12-12 21:59 | 10 |
+| x.ערוץההומור2 | ערוץ ההומור 2 | cellcom | 2026-12-11 22:09 | 9 |
+| x.ערוץההיסטוריה | ערוץ ההיסטוריה | cellcom | 2026-12-14 21:59 | 12 |
+| x.ערוץהידברות | ערוץ הידברות | cellcom | 2026-12-07 21:59 | 5 |
+| x.ערוץהילדים | ערוץ הילדים | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהכוכבים | ערוץ הכוכבים | cellcom | 2026-12-06 21:59 | 4 |
+| x.ערוץהכלכלה | ערוץ הכלכלה | cellcom | 2026-12-06 21:59 | 4 |
+| x.ערוץהמוסיקההיוונית | ערוץ המוסיקה היוונית | cellcom | 2026-12-09 22:00 | 7 |
+| x.ערוץהנופש | ערוץ הנופש | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהסרטיםהיםתיכוני1 | ערוץ הסרטים הים תיכוני 1 | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהסרטיםהיםתיכוני2 | ערוץ הסרטים הים תיכוני 2 | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהקולנועהישראלי | ערוץ הקולנוע הישראלי | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהקומדיותהקלאסיות | ערוץ הקומדיות הקלאסיות | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהקריוקי | ערוץ הקריוקי | cellcom | 2026-12-09 22:00 | 7 |
+| x.ערוץהריאליטי | ערוץ הריאליטי | cellcom | 2026-12-13 21:59 | 11 |
+| x.ערוץהשעשועונים | ערוץ השעשועונים | cellcom | 2026-12-13 21:59 | 11 |
+| x.שיריילדותי | שירי ילדותי | cellcom | 2026-12-13 21:59 | 11 |
+| yesdocu | yes דוקו · yes Docu · yes Docu HD · yes 8 | yes | 2026-12-08 22:11 | 6 |
+| yesisraelicinema | yes קולנוע ישראלי · yes Israeli Cinema · yes Israeli Cinema HD IP only · yes 4 | yes | 2026-12-08 22:21 | 6 |
+| yesmoviesaction | yes סרטים אקשן · yes Movies Action · yes 2 | yes | 2026-12-08 22:19 | 6 |
+| yesmoviescomedy | yes סרטים קומדיה · yes Movies Comedy · yes 3 | yes | 2026-12-08 22:52 | 6 |
+| yesmoviesdrama | yes סרטים דרמה · yes Movies Drama · yes 1 | yes | 2026-12-08 23:18 | 6 |
+| yesmovieskids | yes סרטים ילדים · yes Movies Kids · yes 77 | yes | 2026-12-08 22:05 | 6 |
+| yestvaction | yes TV אקשן · yes TV Action · yes 19 | yes | 2026-12-08 21:30 | 6 |
+| yestvcomedy | yes TV קומדיה · yes TV Comedy · yes 20 | yes | 2026-12-08 22:02 | 6 |
+| yestvdrama | yes TV דרמה · yes TV Drama · yes 18 | yes | 2026-12-08 22:17 | 6 |
+| yoyo | יויו · Yoyo · yes 78 | cellcom | 2026-12-08 21:59 | 6 |
