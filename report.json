@@ -1,28 +1,28 @@
 {
- "built": "2026-12-12T15:55:49+00:00",
+ "built": "2026-12-13T05:20:15+00:00",
  "sources": {
   "freetv": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.2,
+   "seconds": 10.3,
    "until": null
   },
   "cellcom": {
    "channels": 143,
-   "programmes": 30670,
-   "seconds": 13.9,
-   "until": "2026-12-28T18:00+00:00"
+   "programmes": 29102,
+   "seconds": 13.7,
+   "until": "2026-12-29T06:00+00:00"
   },
   "yes": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 9.4,
+   "seconds": 9.5,
    "until": null
   },
   "epgshare": {
    "channels": 107,
    "programmes": 10056,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "until": "2026-12-16T01:00+00:00"
   },
   "openepg": {
@@ -558,7 +558,7 @@
  },
  "yes_numbers_from_previous_run": true,
  "channels": 151,
- "programmes": 31055,
+ "programmes": 29374,
  "per_channel": {
   "baby": {
    "source": "cellcom",
@@ -573,7 +573,7 @@
   "ch9": {
    "source": "cellcom",
    "title": "ערוץ 9",
-   "until": "2026-12-17T23:25+00:00"
+   "until": "2026-12-25T22:15+00:00"
   },
   "daystar": {
    "source": "cellcom",
@@ -643,7 +643,7 @@
   "i24fr": {
    "source": "cellcom",
    "title": "i24NEWS FRENCH",
-   "until": "2026-12-28T16:00+00:00"
+   "until": "2026-12-29T06:00+00:00"
   },
   "i24he": {
    "source": "cellcom",
@@ -738,7 +738,7 @@
   "sport3": {
    "source": "cellcom",
    "title": "ספורט 3",
-   "until": "2026-12-15T21:59+00:00"
+   "until": "2026-12-15T22:00+00:00"
   },
   "sport4": {
    "source": "cellcom",
@@ -758,7 +758,7 @@
   "sport5gold": {
    "source": "cellcom",
    "title": "Sport 5 GOLD",
-   "until": "2026-12-28T17:00+00:00"
+   "until": "2026-12-29T05:35+00:00"
   },
   "sport5live": {
    "source": "cellcom",
@@ -853,7 +853,7 @@
   "x.animalplanet": {
    "source": "cellcom",
    "title": "animal planet",
-   "until": "2026-12-28T16:00+00:00"
+   "until": "2026-12-29T05:50+00:00"
   },
   "x.bober": {
    "source": "cellcom",
@@ -903,7 +903,7 @@
   "x.gbnews": {
    "source": "cellcom",
    "title": "GBNews",
-   "until": "2026-12-28T18:00+00:00"
+   "until": "2026-12-29T05:59+00:00"
   },
   "x.goodlife+": {
    "source": "cellcom",
@@ -968,7 +968,7 @@
   "x.tht": {
    "source": "cellcom",
    "title": "THT",
-   "until": "2026-12-17T22:00+00:00"
+   "until": "2026-12-21T22:00+00:00"
   },
   "x.travel+": {
    "source": "cellcom",
@@ -978,7 +978,7 @@
   "x.tvci": {
    "source": "cellcom",
    "title": "TVCI",
-   "until": "2026-12-17T22:10+00:00"
+   "until": "2026-12-21T22:10+00:00"
   },
   "x.zoom": {
    "source": "cellcom",
@@ -1093,7 +1093,7 @@
   "x.מוזיקהil": {
    "source": "cellcom",
    "title": "מוזיקה il",
-   "until": "2026-12-28T16:00+00:00"
+   "until": "2026-12-29T05:30+00:00"
   },
   "x.סלקום+דוקו": {
    "source": "cellcom",
