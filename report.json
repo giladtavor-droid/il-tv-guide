@@ -1,17 +1,17 @@
 {
- "built": "2026-12-18T18:17:29+00:00",
+ "built": "2026-12-19T06:46:33+00:00",
  "sources": {
   "freetv": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.6,
+   "seconds": 10.3,
    "until": null
   },
   "cellcom": {
    "channels": 144,
-   "programmes": 34967,
-   "seconds": 17.4,
-   "until": "2027-01-03T21:59+00:00"
+   "programmes": 32952,
+   "seconds": 14.8,
+   "until": "2027-01-04T09:30+00:00"
   },
   "yes": {
    "channels": 0,
@@ -22,13 +22,13 @@
   "epgshare": {
    "channels": 107,
    "programmes": 9978,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "until": "2026-12-21T06:15+00:00"
   },
   "openepg": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.2,
+   "seconds": 10.0,
    "until": null
   }
  },
@@ -558,7 +558,7 @@
  },
  "yes_numbers_from_previous_run": true,
  "channels": 152,
- "programmes": 35142,
+ "programmes": 33180,
  "per_channel": {
   "baby": {
    "source": "cellcom",
@@ -758,7 +758,7 @@
   "sport5gold": {
    "source": "cellcom",
    "title": "Sport 5 GOLD",
-   "until": "2027-01-03T18:30+00:00"
+   "until": "2027-01-04T07:00+00:00"
   },
   "sport5live": {
    "source": "cellcom",
@@ -853,7 +853,7 @@
   "x.animalplanet": {
    "source": "cellcom",
    "title": "animal planet",
-   "until": "2027-01-03T19:00+00:00"
+   "until": "2027-01-04T07:30+00:00"
   },
   "x.bober": {
    "source": "cellcom",
@@ -908,7 +908,7 @@
   "x.gbnews": {
    "source": "cellcom",
    "title": "GBNews",
-   "until": "2027-01-03T19:00+00:00"
+   "until": "2027-01-04T09:30+00:00"
   },
   "x.goodlife+": {
    "source": "cellcom",
