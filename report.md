@@ -1,31 +1,31 @@
 # לוח שידורים ישראלי — דוח ריצה
 
-נבנה: 2026-12-19T06:46:33+00:00
+נבנה: 2026-12-19T17:47:43+00:00
 
 | מקור | ערוצים | תוכניות | עד |
 |---|---|---|---|
 | freetv | 0 | 0 | - |
-| cellcom | 144 | 32952 | 2027-01-04 09:30 |
+| cellcom | 144 | 31292 | 2027-01-04 18:30 |
 | yes | 0 | 0 | - |
-| epgshare | 107 | 9978 | 2026-12-21 06:15 |
+| epgshare | 107 | 10503 | 2026-12-22 06:15 |
 | openepg | 0 | 0 | - |
 
 | מפתח | שמות תצוגה | מקור | עד | ימים קדימה |
 |---|---|---|---|---|
 | baby | בייבי · Baby · yes 81 | cellcom | 2026-12-24 22:00 | 5 |
 | ch23 | ערוץ 23 רק ישראלי · 23 Only Israeli · yes 23 | cellcom | 2026-12-27 21:59 | 8 |
-| ch9 | ישראל פלוס · Israel Plus · ערוץ 9 · yes 9 | cellcom | 2026-12-25 22:15 | 6 |
+| ch9 | ישראל פלוס · Israel Plus · ערוץ 9 · yes 9 | cellcom | 2027-01-01 22:30 | 13 |
 | daystar | DAYSTAR · yes 48 | cellcom | 2026-12-25 21:59 | 6 |
 | discovery | דיסקברי · Discovery Channel · Discovery · yes 42 | cellcom | 2026-12-25 21:59 | 6 |
 | disney | דיסני · Disney Channel · Disney · yes 89 | cellcom | 2026-12-25 21:59 | 6 |
 | disneyjunior | דיסני ג'וניור · Disney Junior · yes 84 | cellcom | 2027-01-01 21:59 | 13 |
-| echannel | ערוץ הבידור E · E! Entertainment | epgshare | 2026-12-21 00:34 | 1 |
-| ego | אגו · EGO · ערוץ אגו שידור חי · yes 117 | epgshare | 2026-12-21 00:21 | 1 |
+| echannel | ערוץ הבידור E · E! Entertainment | epgshare | 2026-12-22 00:41 | 2 |
+| ego | אגו · EGO · ערוץ אגו שידור חי · yes 117 | epgshare | 2026-12-22 00:15 | 2 |
 | eurosport1 | יורוספורט 1 · Eurosport 1 Israel · Eurosport 1 · yes 61 | cellcom | 2027-01-02 21:59 | 14 |
 | eurosport2 | יורוספורט 2 · Eurosport 2 Israel · Eurosport 2 · yes 62 | cellcom | 2027-01-02 21:59 | 14 |
 | foody | FOODY · yes 212 | cellcom | 2026-12-25 22:14 | 6 |
-| ftv | ערוץ האופנה FTV · Fashion TV · ערוץ האופנה FTV שידור חי | epgshare | 2026-12-21 06:15 | 1 |
-| hotisraeli | הוט בידור ישראלי · HOT Israeli Entertainment | epgshare | 2026-12-21 00:13 | 1 |
+| ftv | ערוץ האופנה FTV · Fashion TV · ערוץ האופנה FTV שידור חי | epgshare | 2026-12-22 06:15 | 2 |
+| hotisraeli | הוט בידור ישראלי · HOT Israeli Entertainment | epgshare | 2026-12-22 00:15 | 2 |
 | i24ar | i24NEWS Arabic · i24 Arabic · yes 119 | cellcom | 2026-12-24 22:30 | 5 |
 | i24en | i24NEWS English · i24 English · yes 118 | cellcom | 2026-12-24 22:00 | 5 |
 | i24fr | i24NEWS French · i24 French | cellcom | 2027-01-01 21:59 | 13 |
@@ -39,7 +39,7 @@
 | music24 | מוזיקה 24 · Music 24 · Channel 24 Music · מוסיקה 24 · yes 24 | cellcom | 2026-12-25 21:59 | 6 |
 | natgeo | נשיונל גיאוגרפיק · National Geographic · נשיונל ג'יאוגרפיק | cellcom | 2027-01-01 21:59 | 13 |
 | natgeowild | נשיונל גיאוגרפיק WILD · Nat Geo Wild · נשיונל ג'יאוגרפיק WILD | cellcom | 2026-12-24 22:13 | 5 |
-| nickelodeon | ניקלודיאון · Nickelodeon · ניקלודיאון שידור חי · yes 91 | epgshare | 2026-12-21 00:11 | 1 |
+| nickelodeon | ניקלודיאון · Nickelodeon · ניקלודיאון שידור חי · yes 91 | epgshare | 2026-12-22 00:11 | 2 |
 | now14 | עכשיו 14 · Now 14 · ערוץ 14 · yes 14 | cellcom | 2026-12-27 21:59 | 8 |
 | one | ערוץ One · One · ONE 1 · yes 50 | cellcom | 2026-12-27 21:59 | 8 |
 | one2 | ערוץ One 2 · One 2 · yes 49 | cellcom | 2026-12-27 21:59 | 8 |
@@ -51,29 +51,29 @@
 | sport4 | ספורט 4 · Sport 4 Israel · yes 54 | cellcom | 2026-12-23 21:59 | 4 |
 | sport5 | ספורט 5 · Sport 5 · yes 55 | cellcom | 2026-12-27 21:59 | 8 |
 | sport54k | ספורט 5 4K · Sport 5 4K · yes 560 | cellcom | 2026-12-27 21:59 | 8 |
-| sport5gold | ספורט 5 גולד · Sport 5 Gold · yes 57 | cellcom | 2027-01-04 07:00 | 16 |
+| sport5gold | ספורט 5 גולד · Sport 5 Gold · yes 57 | cellcom | 2027-01-04 18:30 | 16 |
 | sport5live | ספורט 5 לייב · Sport 5 Live · yes 58 | cellcom | 2026-12-27 21:59 | 8 |
 | sport5max | ספורט 5 מקס · Sport 5 MAX · yes 60 | cellcom | 2026-12-27 21:59 | 8 |
 | sport5plus | ספורט 5 פלוס · Sport 5 Plus · yes 56 | cellcom | 2026-12-27 21:59 | 8 |
 | sport5stars | ספורט 5 סטארס · Sport 5 Stars · yes 59 | cellcom | 2026-12-27 21:59 | 8 |
 | sport6 | ספורט 6 · Sport 6 Israel · yes 64 | cellcom | 2026-12-23 21:59 | 4 |
-| teennick | טין ניק · TeenNick · ערוץ TeenNick · yes 94 | epgshare | 2026-12-21 00:11 | 1 |
-| travel | ערוץ הטיולים · Travel Channel · yes 72 | epgshare | 2026-12-21 00:00 | 1 |
-| viva | ערוץ ויוה · Viva · ערוץ ויוה שידור חי | epgshare | 2026-12-21 00:15 | 1 |
-| vivapremium | ויוה פרימיום · Viva Premium | epgshare | 2026-12-21 05:37 | 1 |
+| teennick | טין ניק · TeenNick · ערוץ TeenNick · yes 94 | epgshare | 2026-12-22 00:10 | 2 |
+| travel | ערוץ הטיולים · Travel Channel · yes 72 | epgshare | 2026-12-22 00:00 | 2 |
+| viva | ערוץ ויוה · Viva · ערוץ ויוה שידור חי | epgshare | 2026-12-22 00:16 | 2 |
+| vivapremium | ויוה פרימיום · Viva Premium | epgshare | 2026-12-22 05:32 | 2 |
 | x. | Время | cellcom | 2026-12-28 21:59 | 9 |
-| x.+סלקוםactionmovies | +סלקום ACTION MOVIES | cellcom | 2026-12-24 13:40 | 5 |
-| x.+סלקוםcomedymovies | +סלקום COMEDY MOVIES | cellcom | 2026-12-24 13:56 | 5 |
-| x.+סלקוםdramamovies | +סלקום DRAMA MOVIES | cellcom | 2026-12-24 11:42 | 5 |
-| x.+סלקוםfamilymovies | +סלקום FAMILY MOVIES | cellcom | 2026-12-24 12:58 | 5 |
+| x.+סלקוםactionmovies | +סלקום ACTION MOVIES | cellcom | 2026-12-24 13:40 | 4 |
+| x.+סלקוםcomedymovies | +סלקום COMEDY MOVIES | cellcom | 2026-12-24 13:56 | 4 |
+| x.+סלקוםdramamovies | +סלקום DRAMA MOVIES | cellcom | 2026-12-24 11:42 | 4 |
+| x.+סלקוםfamilymovies | +סלקום FAMILY MOVIES | cellcom | 2026-12-24 12:58 | 4 |
 | x.1+1 | 1+1 · yes 196 | cellcom | 2026-12-26 01:15 | 6 |
 | x.102תלאביב | 102 תל-אביב | cellcom | 2026-12-27 22:00 | 8 |
 | x.24 | Россия 24 | cellcom | 2026-12-24 22:00 | 5 |
 | x.8tv | 8TV | cellcom | 2026-12-25 22:50 | 6 |
-| x.animalplanet | animal planet · yes 47 | cellcom | 2027-01-04 07:30 | 16 |
+| x.animalplanet | animal planet · yes 47 | cellcom | 2027-01-04 18:00 | 16 |
 | x.bober | Бобёр - bober · yes 188 | cellcom | 2026-12-28 21:59 | 9 |
 | x.cellcomaction | Cellcom Action | cellcom | 2026-12-20 00:00 | 0 |
-| x.cellcommoviesaction | Cellcom Movies Action | cellcom | 2026-12-24 13:40 | 5 |
+| x.cellcommoviesaction | Cellcom Movies Action | cellcom | 2026-12-24 13:40 | 4 |
 | x.domkino | Дом Кино - dom kino · yes 199 | cellcom | 2026-12-28 21:59 | 9 |
 | x.domkinopremium | Dom Kino Premium · yes 183 | cellcom | 2026-12-28 21:59 | 9 |
 | x.e | E! · yes 31 | cellcom | 2027-01-03 21:59 | 15 |
@@ -81,7 +81,7 @@
 | x.fomo | FOMO | cellcom | 2026-12-27 21:59 | 8 |
 | x.foodnetwork | Food Network | cellcom | 2026-12-24 22:00 | 5 |
 | x.friday | !FRIDAY | cellcom | 2026-12-25 00:10 | 5 |
-| x.gbnews | GBNews | cellcom | 2027-01-04 09:30 | 16 |
+| x.gbnews | GBNews | cellcom | 2027-01-04 18:00 | 16 |
 | x.goodlife+ | GOOD LIFE+ | cellcom | 2026-12-27 21:59 | 8 |
 | x.iltv | ILTV | cellcom | 2026-12-24 22:00 | 5 |
 | x.lubimoyakino | LUBIMOYA KINO | cellcom | 2026-12-25 23:15 | 6 |
@@ -120,19 +120,19 @@
 | x.כחוליוון | כחול יוון | cellcom | 2026-12-21 01:00 | 1 |
 | x.לוגי | לוגי | cellcom | 2026-12-27 21:59 | 8 |
 | x.מוזיקהil | מוזיקה il | cellcom | 2027-01-01 22:30 | 13 |
-| x.סלקום+דוקו | סלקום+ דוקו | cellcom | 2026-12-25 17:27 | 6 |
-| x.סלקום+סדרות | סלקום+ סדרות | cellcom | 2026-12-25 11:40 | 6 |
-| x.סלקום+קידס | סלקום+ קידס | cellcom | 2026-12-24 09:34 | 5 |
-| x.סלקוםactionmovies | סלקום ACTION MOVIES | epgshare | 2026-12-21 04:23 | 1 |
-| x.סלקוםcomedymovies | סלקום COMEDY MOVIES | cellcom | 2026-12-24 13:56 | 5 |
-| x.סלקוםdramamovies | סלקום DRAMA MOVIES | cellcom | 2026-12-24 11:42 | 5 |
-| x.סלקוםfamilymovies | סלקום FAMILY MOVIES | cellcom | 2026-12-24 12:58 | 5 |
-| x.סלקוםדוקו | סלקום דוקו | cellcom | 2026-12-25 17:27 | 6 |
-| x.סלקוםסדרות | סלקום סדרות | cellcom | 2026-12-25 11:40 | 6 |
-| x.סלקוםקידס | סלקום קידס | cellcom | 2026-12-24 09:34 | 5 |
+| x.סלקום+דוקו | סלקום+ דוקו | cellcom | 2026-12-25 17:27 | 5 |
+| x.סלקום+סדרות | סלקום+ סדרות | cellcom | 2026-12-25 11:40 | 5 |
+| x.סלקום+קידס | סלקום+ קידס | cellcom | 2026-12-24 09:34 | 4 |
+| x.סלקוםactionmovies | סלקום ACTION MOVIES | epgshare | 2026-12-22 05:01 | 2 |
+| x.סלקוםcomedymovies | סלקום COMEDY MOVIES | cellcom | 2026-12-24 13:56 | 4 |
+| x.סלקוםdramamovies | סלקום DRAMA MOVIES | cellcom | 2026-12-24 11:42 | 4 |
+| x.סלקוםfamilymovies | סלקום FAMILY MOVIES | cellcom | 2026-12-24 12:58 | 4 |
+| x.סלקוםדוקו | סלקום דוקו | cellcom | 2026-12-25 17:27 | 5 |
+| x.סלקוםסדרות | סלקום סדרות | cellcom | 2026-12-25 11:40 | 5 |
+| x.סלקוםקידס | סלקום קידס | cellcom | 2026-12-24 09:34 | 4 |
 | x.עושיםחדשות16 | עושים חדשות 16 | cellcom | 2026-12-25 23:00 | 6 |
-| x.ערוץ3 | ערוץ 3 שידור חי | epgshare | 2026-12-21 00:29 | 1 |
-| x.ערוץ8 | ערוץ 8 שידור חי | epgshare | 2026-12-21 00:24 | 1 |
+| x.ערוץ3 | ערוץ 3 שידור חי | epgshare | 2026-12-22 00:09 | 2 |
+| x.ערוץ8 | ערוץ 8 שידור חי | epgshare | 2026-12-22 01:20 | 2 |
 | x.ערוץדוקופשע | ערוץ דוקו פשע | cellcom | 2026-12-27 21:59 | 8 |
 | x.ערוץהאהבה | ערוץ האהבה | cellcom | 2026-12-27 21:59 | 8 |
 | x.ערוץהאקשןהעולמי1 | ערוץ האקשן העולמי 1 | cellcom | 2026-12-26 21:59 | 7 |
