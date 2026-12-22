@@ -1,17 +1,17 @@
 {
- "built": "2026-12-21T21:47:20+00:00",
+ "built": "2026-12-22T07:48:12+00:00",
  "sources": {
   "freetv": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.7,
+   "seconds": 10.4,
    "until": null
   },
   "cellcom": {
-   "channels": 145,
-   "programmes": 36595,
-   "seconds": 21.0,
-   "until": "2027-01-06T23:00+00:00"
+   "channels": 146,
+   "programmes": 35572,
+   "seconds": 20.4,
+   "until": "2027-01-07T09:30+00:00"
   },
   "yes": {
    "channels": 0,
@@ -22,13 +22,13 @@
   "epgshare": {
    "channels": 106,
    "programmes": 10212,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "until": "2026-12-24T06:15+00:00"
   },
   "openepg": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.4,
+   "seconds": 10.0,
    "until": null
   }
  },
@@ -557,8 +557,8 @@
   ]
  },
  "yes_numbers_from_previous_run": true,
- "channels": 153,
- "programmes": 37076,
+ "channels": 154,
+ "programmes": 36131,
  "per_channel": {
   "baby": {
    "source": "cellcom",
@@ -663,7 +663,7 @@
   "kanedu": {
    "source": "cellcom",
    "title": "כאן חינוכית",
-   "until": "2027-01-06T22:04+00:00"
+   "until": "2027-01-07T08:12+00:00"
   },
   "keshet12": {
    "source": "cellcom",
@@ -738,12 +738,12 @@
   "sport3": {
    "source": "cellcom",
    "title": "ספורט 3",
-   "until": "2026-12-24T21:59+00:00"
+   "until": "2026-12-25T21:59+00:00"
   },
   "sport4": {
    "source": "cellcom",
    "title": "ספורט 4",
-   "until": "2026-12-24T21:59+00:00"
+   "until": "2026-12-25T21:59+00:00"
   },
   "sport5": {
    "source": "cellcom",
@@ -758,7 +758,7 @@
   "sport5gold": {
    "source": "cellcom",
    "title": "Sport 5 GOLD",
-   "until": "2027-01-06T22:45+00:00"
+   "until": "2027-01-07T08:00+00:00"
   },
   "sport5live": {
    "source": "cellcom",
@@ -783,7 +783,7 @@
   "sport6": {
    "source": "cellcom",
    "title": "ספורט 6",
-   "until": "2026-12-24T21:59+00:00"
+   "until": "2026-12-25T21:59+00:00"
   },
   "teennick": {
    "source": "epgshare",
@@ -807,8 +807,8 @@
   },
   "x.": {
    "source": "cellcom",
-   "title": "Время",
-   "until": "2026-12-28T21:59+00:00"
+   "title": "Телекафе",
+   "until": "2026-12-28T22:00+00:00"
   },
   "x.+סלקוםactionmovies": {
    "source": "cellcom",
@@ -848,7 +848,12 @@
   "x.13": {
    "source": "cellcom",
    "title": "13",
-   "until": "2026-12-23T22:00+00:00"
+   "until": "2026-12-24T22:00+00:00"
+  },
+  "x.14": {
+   "source": "cellcom",
+   "title": "14",
+   "until": "2026-12-23T22:45+00:00"
   },
   "x.24": {
    "source": "cellcom",
@@ -863,7 +868,7 @@
   "x.animalplanet": {
    "source": "cellcom",
    "title": "animal planet",
-   "until": "2027-01-06T22:00+00:00"
+   "until": "2027-01-07T08:25+00:00"
   },
   "x.bober": {
    "source": "cellcom",
@@ -888,7 +893,7 @@
   "x.e": {
    "source": "cellcom",
    "title": "E!",
-   "until": "2027-01-06T22:05+00:00"
+   "until": "2027-01-07T07:50+00:00"
   },
   "x.eco99fm": {
    "source": "cellcom",
@@ -913,7 +918,7 @@
   "x.gbnews": {
    "source": "cellcom",
    "title": "GBNews",
-   "until": "2027-01-06T23:00+00:00"
+   "until": "2027-01-07T09:30+00:00"
   },
   "x.goodlife+": {
    "source": "cellcom",
@@ -953,7 +958,7 @@
   "x.perviikanal": {
    "source": "cellcom",
    "title": "Первый канал - pervii kanal",
-   "until": "2026-12-28T22:00+00:00"
+   "until": "2027-01-01T22:20+00:00"
   },
   "x.rtr": {
    "source": "cellcom",
