@@ -1,34 +1,34 @@
 {
- "built": "2026-12-25T19:25:06+00:00",
+ "built": "2026-12-26T07:39:29+00:00",
  "sources": {
   "freetv": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.2,
+   "seconds": 10.8,
    "until": null
   },
   "cellcom": {
    "channels": 146,
-   "programmes": 35187,
-   "seconds": 14.8,
+   "programmes": 33228,
+   "seconds": 19.3,
    "until": "2027-01-11T21:59+00:00"
   },
   "yes": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 9.5,
+   "seconds": 9.4,
    "until": null
   },
   "epgshare": {
    "channels": 107,
    "programmes": 10346,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "until": "2026-12-28T06:15+00:00"
   },
   "openepg": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 9.9,
+   "seconds": 10.3,
    "until": null
   }
  },
@@ -558,7 +558,7 @@
  },
  "yes_numbers_from_previous_run": true,
  "channels": 154,
- "programmes": 35674,
+ "programmes": 33766,
  "per_channel": {
   "baby": {
    "source": "cellcom",
@@ -913,7 +913,7 @@
   "x.friday": {
    "source": "cellcom",
    "title": "!FRIDAY",
-   "until": "2027-01-10T20:20+00:00"
+   "until": "2027-01-11T21:59+00:00"
   },
   "x.gbnews": {
    "source": "cellcom",
@@ -968,7 +968,7 @@
   "x.rtvi": {
    "source": "cellcom",
    "title": "RTVi",
-   "until": "2027-01-10T21:05+00:00"
+   "until": "2027-01-11T08:30+00:00"
   },
   "x.shansontv": {
    "source": "cellcom",
@@ -1258,7 +1258,7 @@
   "x.ערוץהידברות": {
    "source": "cellcom",
    "title": "ערוץ הידברות",
-   "until": "2027-01-10T20:00+00:00"
+   "until": "2027-01-11T21:59+00:00"
   },
   "x.ערוץהילדים": {
    "source": "cellcom",
