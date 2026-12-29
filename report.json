@@ -1,17 +1,17 @@
 {
- "built": "2026-12-28T23:28:50+00:00",
+ "built": "2026-12-29T08:42:28+00:00",
  "sources": {
   "freetv": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.6,
+   "seconds": 11.1,
    "until": null
   },
   "cellcom": {
    "channels": 147,
-   "programmes": 37451,
-   "seconds": 18.5,
-   "until": "2027-01-14T00:00+00:00"
+   "programmes": 36820,
+   "seconds": 20.4,
+   "until": "2027-01-14T09:00+00:00"
   },
   "yes": {
    "channels": 0,
@@ -22,13 +22,13 @@
   "epgshare": {
    "channels": 107,
    "programmes": 9981,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "until": "2026-12-31T06:15+00:00"
   },
   "openepg": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.2,
+   "seconds": 10.4,
    "until": null
   }
  },
@@ -558,7 +558,7 @@
  },
  "yes_numbers_from_previous_run": true,
  "channels": 155,
- "programmes": 37832,
+ "programmes": 37180,
  "per_channel": {
   "baby": {
    "source": "cellcom",
@@ -653,7 +653,7 @@
   "junior": {
    "source": "cellcom",
    "title": "ג'וניור",
-   "until": "2027-01-04T22:05+00:00"
+   "until": "2027-01-10T22:10+00:00"
   },
   "kan11": {
    "source": "cellcom",
@@ -663,7 +663,7 @@
   "kanedu": {
    "source": "cellcom",
    "title": "כאן חינוכית",
-   "until": "2027-01-13T23:50+00:00"
+   "until": "2027-01-14T08:43+00:00"
   },
   "keshet12": {
    "source": "cellcom",
@@ -738,12 +738,12 @@
   "sport3": {
    "source": "cellcom",
    "title": "ספורט 3",
-   "until": "2027-01-01T21:59+00:00"
+   "until": "2027-01-02T21:59+00:00"
   },
   "sport4": {
    "source": "cellcom",
    "title": "ספורט 4",
-   "until": "2027-01-01T21:59+00:00"
+   "until": "2027-01-02T21:59+00:00"
   },
   "sport5": {
    "source": "cellcom",
@@ -807,8 +807,8 @@
   },
   "x.": {
    "source": "cellcom",
-   "title": "Музыка первого",
-   "until": "2027-01-05T00:00+00:00"
+   "title": "Время",
+   "until": "2027-01-04T21:59+00:00"
   },
   "x.+סלקוםactionmovies": {
    "source": "cellcom",
@@ -973,7 +973,7 @@
   "x.rtvi": {
    "source": "cellcom",
    "title": "RTVi",
-   "until": "2027-01-14T00:00+00:00"
+   "until": "2027-01-14T09:00+00:00"
   },
   "x.shansontv": {
    "source": "cellcom",
@@ -1203,7 +1203,7 @@
   "x.ערוץהדרמותההודיות1": {
    "source": "cellcom",
    "title": "ערוץ הדרמות ההודיות 1",
-   "until": "2027-01-03T21:59+00:00"
+   "until": "2027-01-10T21:59+00:00"
   },
   "x.ערוץהדרמותההודיות2": {
    "source": "cellcom",
@@ -1328,7 +1328,7 @@
   "x.שיריילדותי": {
    "source": "cellcom",
    "title": "שירי ילדותי",
-   "until": "2027-01-03T21:59+00:00"
+   "until": "2027-01-10T21:59+00:00"
   },
   "yoyo": {
    "source": "cellcom",
