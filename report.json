@@ -1,22 +1,22 @@
 {
- "built": "2027-01-01T20:58:07+00:00",
+ "built": "2027-01-02T08:11:15+00:00",
  "sources": {
   "freetv": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.6,
+   "seconds": 10.2,
    "until": null
   },
   "cellcom": {
-   "channels": 148,
-   "programmes": 33743,
-   "seconds": 15.9,
-   "until": "2027-01-17T21:59+00:00"
+   "channels": 152,
+   "programmes": 32024,
+   "seconds": 13.6,
+   "until": "2027-01-18T09:00+00:00"
   },
   "yes": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 9.5,
+   "seconds": 9.3,
    "until": null
   },
   "epgshare": {
@@ -28,7 +28,7 @@
   "openepg": {
    "channels": 0,
    "programmes": 0,
-   "seconds": 10.1,
+   "seconds": 9.9,
    "until": null
   }
  },
@@ -557,8 +557,8 @@
   ]
  },
  "yes_numbers_from_previous_run": true,
- "channels": 156,
- "programmes": 34349,
+ "channels": 160,
+ "programmes": 32667,
  "per_channel": {
   "baby": {
    "source": "cellcom",
@@ -643,7 +643,7 @@
   "i24fr": {
    "source": "cellcom",
    "title": "i24NEWS FRENCH",
-   "until": "2027-01-17T21:00+00:00"
+   "until": "2027-01-18T09:00+00:00"
   },
   "i24he": {
    "source": "cellcom",
@@ -868,7 +868,7 @@
   "x.animalplanet": {
    "source": "cellcom",
    "title": "animal planet",
-   "until": "2027-01-17T21:00+00:00"
+   "until": "2027-01-18T08:25+00:00"
   },
   "x.bober": {
    "source": "cellcom",
@@ -915,6 +915,16 @@
    "title": "Food Network",
    "until": "2027-01-07T22:00+00:00"
   },
+  "x.foodslide": {
+   "source": "cellcom",
+   "title": "food slide",
+   "until": "2027-01-10T21:59+00:00"
+  },
+  "x.foodyslide": {
+   "source": "cellcom",
+   "title": "foody slide",
+   "until": "2027-01-10T21:59+00:00"
+  },
   "x.friday": {
    "source": "cellcom",
    "title": "!FRIDAY",
@@ -930,10 +940,20 @@
    "title": "GOOD LIFE+",
    "until": "2027-01-10T21:59+00:00"
   },
+  "x.i24slide": {
+   "source": "cellcom",
+   "title": "I24 slide",
+   "until": "2027-01-10T21:59+00:00"
+  },
   "x.iltv": {
    "source": "cellcom",
    "title": "ILTV",
    "until": "2027-01-07T22:00+00:00"
+  },
+  "x.iltvslide": {
+   "source": "cellcom",
+   "title": "ILTV slide",
+   "until": "2027-01-10T21:59+00:00"
   },
   "x.lubimoyakino": {
    "source": "cellcom",
@@ -978,7 +998,7 @@
   "x.rtvi": {
    "source": "cellcom",
    "title": "RTVi",
-   "until": "2027-01-17T21:45+00:00"
+   "until": "2027-01-18T08:30+00:00"
   },
   "x.shansontv": {
    "source": "cellcom",
